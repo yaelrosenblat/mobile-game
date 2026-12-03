@@ -100,19 +100,11 @@ The overall Texture2D memory reduction includes this difference in loaded assets
 
 ### **Before Optimization**
 
-**CPU Usage**
-
-**Rendering**
-
-**Memory**
+![Unity Profiler memory before optimization](Per/Before_memory.png)
 
 ### **After Optimization**
 
-**CPU Usage**
-
-**Memory**
-
-**Texture Breakdown**
+![Unity Profiler memory after optimization](Per/After_Memory.png)
 
 ## **7. Target Frame Rate**
 

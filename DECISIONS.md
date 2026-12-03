@@ -33,3 +33,9 @@
 **AI:** Used ChatGPT to help document and explain the configuration service architecture decision.
 
 **Who:** Yael Rosenblat, Chen Weiss, May Solomon.
+
+## 2026-12-03 — Target 30 FPS on mobile
+
+**Chose:** Set `Application.targetFrameRate = 30` in `Bootstrap.Awake()`.
+
+**Why:** For a casual grocery management game, 30 FPS balances visual smoothness with a lower rendering workload. We considered battery use and device temperature when choosing the target.
