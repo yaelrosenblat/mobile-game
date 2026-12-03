@@ -10,6 +10,7 @@ public class Bootstrap : MonoBehaviour
     void Awake()
     {
         DontDestroyOnLoad(gameObject);       // Services survives every scene change
+        Application.targetFrameRate = 30;
 
         // Initialize services in order
         Services.Save = new PlayerPrefsSaveService();
