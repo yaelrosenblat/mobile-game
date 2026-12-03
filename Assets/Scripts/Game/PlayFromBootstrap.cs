@@ -1,3 +1,4 @@
+#if UNITY_EDITOR
 // Assets/Editor/PlayFromBootstrap.cs: runs only in the editor, never in the game
 using UnityEditor;
 using UnityEditor.SceneManagement;
@@ -14,3 +15,4 @@ static class PlayFromBootstrap
             AssetDatabase.LoadAssetAtPath<SceneAsset>("Assets/Scenes/Bootstrap.unity");
     }
 }
+#endif

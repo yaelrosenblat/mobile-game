@@ -659,7 +659,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 9132215263629735685, guid: 403c96ecddf9a6c4cb96865a1a015e82, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 403c96ecddf9a6c4cb96865a1a015e82, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1580,7 +1580,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Game::CustomerPoolingSystem
   customerPrefab: {fileID: 876064173866346484, guid: 74488599faf7fa543aade80566cd8282, type: 3}
-  poolSize: 2
 --- !u!4 &528594795
 Transform:
   m_ObjectHideFlags: 0
@@ -1857,7 +1856,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CustomerPoolingSystem
   customerPrefab: {fileID: 876064173866346484, guid: 74488599faf7fa543aade80566cd8282, type: 3}
-  poolSize: 5
 --- !u!1 &754853081
 GameObject:
   m_ObjectHideFlags: 0
@@ -2553,7 +2551,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -5004643638299570384, guid: 13e9c06b4b575da47a9010f8ebe66137, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 13e9c06b4b575da47a9010f8ebe66137, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -4583,9 +4581,6 @@ MonoBehaviour:
   - {fileID: 79625727}
   - {fileID: 1463506827}
   failedRouteWait: 3
-  initialSpawnDelay: 5
-  spawnDelayDecrease: 0.5
-  minimumSpawnDelay: 1
 --- !u!1 &1680038907
 GameObject:
   m_ObjectHideFlags: 0
@@ -5758,7 +5753,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 9132215263629735685, guid: 403c96ecddf9a6c4cb96865a1a015e82, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 403c96ecddf9a6c4cb96865a1a015e82, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
