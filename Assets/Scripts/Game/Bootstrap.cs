@@ -1,13 +1,14 @@
 
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using System.Threading.Tasks;
 
 // The only script in the Bootstrap scene, the first scene in the Scene List.
 public class Bootstrap : MonoBehaviour
 {
     [SerializeField] private EconomyConfig economyConfig;
 
-    void Awake()
+    async void Awake()
     {
         DontDestroyOnLoad(gameObject);
         Application.targetFrameRate = 30;
@@ -26,7 +27,12 @@ public class Bootstrap : MonoBehaviour
 
         Services.Settings = new PlayerPrefsSettingsService();
 
-        // Load the first screen
+        // Initialize Unity Gaming Services and sign in
+        bool online = await Ugs.StartAsync();
+
+        Debug.Log("UGS online: " + online);
+
+        // Load the first screen after authentication attempt
         SceneManager.LoadScene("home");
     }
 }
