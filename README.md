@@ -80,7 +80,7 @@ Use [ACCOUNT_TESTING.md](ACCOUNT_TESTING.md) for the full device checklist. Befo
 
 [Android reinstall demonstration — Google Drive folder](https://drive.google.com/drive/folders/1k57BCvJ6e4ov_IePypr04VIKmCINtS_7)
 
-Recording upload pending. This folder link is a destination for the demonstration, not confirmation that the video or reinstall test is complete. Ensure the instructor has viewer access before submission.
+
 
 Show the same Player ID and changed gameplay values before uninstall and after reinstall/sign-in. Keep the password private. Confirm cloud synchronization before uninstalling.
 
