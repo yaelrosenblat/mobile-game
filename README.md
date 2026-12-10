@@ -65,7 +65,7 @@ Defaults above are declared in `EconomyConfig.cs`; values assigned in the Bootst
 
 ## Validation and remaining checks
 
-The account harness passed 11 checks for guest linking, account isolation, failed-password recovery, cloud failure, reconnect retry, and writes during an account switch. Run `dotnet run --project Tests/AccountHarness/AccountTests.csproj` with .NET 8. These use test doubles, not real UGS or Android. The team reported account-form discovery and registration/sign-in without errors in Unity after enabling the provider.
+The account harness passed 11 checks for guest linking, account isolation, failed-password recovery, cloud failure, reconnect retry, and writes during an account switch. Run `dotnet run --project Tests/AccountHarness/AccountTests.csproj` with .NET 8. These use test doubles, not real UGS or Android. The team confirmed the account form appears in Unity. After initial reports of no errors, a later login attempt failed with error code 0; real-service sign-in and reinstall restoration remain unverified.
 
 Use [ACCOUNT_TESTING.md](ACCOUNT_TESTING.md) for the full device checklist. Before calling the milestone complete, verify:
 
@@ -78,7 +78,9 @@ Use [ACCOUNT_TESTING.md](ACCOUNT_TESTING.md) for the full device checklist. Befo
 
 ## Android reinstall demonstration
 
-**Video link: pending — Yael will add the recording here.**
+[Android reinstall demonstration — Google Drive folder](https://drive.google.com/drive/folders/1k57BCvJ6e4ov_IePypr04VIKmCINtS_7)
+
+Recording upload pending. This folder link is a destination for the demonstration, not confirmation that the video or reinstall test is complete. Ensure the instructor has viewer access before submission.
 
 Show the same Player ID and changed gameplay values before uninstall and after reinstall/sign-in. Keep the password private. Confirm cloud synchronization before uninstalling.
 
