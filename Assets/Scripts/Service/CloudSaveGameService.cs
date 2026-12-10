@@ -4,9 +4,9 @@ using System.Collections.Generic;
 using System.Threading.Tasks;
 using UnityEngine;
 using Unity.Services.CloudSave;
-using Unity.Services.CloudSave.Models;
 
-public class CloudSaveGameService : ISaveService{
+public class CloudSaveGameService : ISaveService
+{
     private readonly Dictionary<string, int> data =
         new Dictionary<string, int>();
 
@@ -26,7 +26,7 @@ public class CloudSaveGameService : ISaveService{
 
     public async Task LoadAsync()
     {
-        // Start with local progress as the offline backup.
+        // Start with locally saved progress.
         foreach (string key in SaveKeys)
         {
             data[key] = localSave.GetInt(key, DefaultValue(key));
@@ -35,28 +35,48 @@ public class CloudSaveGameService : ISaveService{
         try
         {
             var cloudData =
-                await Unity.Services.CloudSave.CloudSaveService.Instance.Data.Player.LoadAsync(SaveKeys);
+                await Unity.Services.CloudSave.CloudSaveService.Instance
+                    .Data.Player.LoadAsync(SaveKeys);
+
+            var valuesToUpload = new Dictionary<string, object>();
 
             foreach (string key in SaveKeys)
             {
-                if (cloudData.TryGetValue(key, out var item))
+                bool hasCloudValue = cloudData.TryGetValue(key, out var item);
+                bool hasLocalChanges = localSave.IsDirty(key);
+
+                if (hasCloudValue && !hasLocalChanges)
                 {
+                    // No offline changes: use cloud progress.
                     data[key] = item.Value.GetAs<int>();
                     localSave.SetInt(key, data[key]);
                 }
+
+                // Upload local progress if it changed offline,
+                // or if this key does not exist in the cloud.
+                valuesToUpload[key] = data[key];
+            }
+
+            // Upload the merged progress.
+            await Unity.Services.CloudSave.CloudSaveService.Instance
+                .Data.Player.SaveAsync(valuesToUpload);
+
+            // Clear dirty flags only after successful upload.
+            foreach (string key in SaveKeys)
+            {
+                localSave.ClearDirty(key);
             }
 
             cloudReady = true;
 
-            // Upload local values for keys not yet in the cloud.
-            await SaveAllAsync();
-
-            Debug.Log("Cloud Save loaded successfully.");
+            Debug.Log("Cloud Save loaded and synchronized!");
         }
         catch (Exception e)
         {
             cloudReady = false;
-            Debug.LogWarning("Cloud Save unavailable. Using local progress: " + e.Message);
+            Debug.LogWarning(
+                "Cloud Save unavailable. Using local progress: " + e.Message
+            );
         }
     }
 
@@ -82,26 +102,17 @@ public class CloudSaveGameService : ISaveService{
     {
         try
         {
-            await Unity.Services.CloudSave.CloudSaveService.Instance.Data.Player.SaveAsync(
-                new Dictionary<string, object> { { key, value } }
-            );
+            await Unity.Services.CloudSave.CloudSaveService.Instance
+                .Data.Player.SaveAsync(
+                    new Dictionary<string, object> { { key, value } }
+                );
+
+            localSave.ClearDirty(key);
         }
         catch (Exception e)
         {
             Debug.LogWarning("Cloud Save failed: " + e.Message);
         }
-    }
-
-    private async Task SaveAllAsync()
-    {
-        var cloudValues = new Dictionary<string, object>();
-
-        foreach (string key in SaveKeys)
-        {
-            cloudValues[key] = data[key];
-        }
-
-        await Unity.Services.CloudSave.CloudSaveService.Instance.Data.Player.SaveAsync(cloudValues);
     }
 
     private int DefaultValue(string key)

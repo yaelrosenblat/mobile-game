@@ -5,6 +5,7 @@ using UnityEngine;
 public class CoinCounter : MonoBehaviour
 {
     [SerializeField] private TMP_Text label;
+    [SerializeField] private TMP_Text youaernedText;
 
     private void Start()
     {
@@ -31,17 +32,22 @@ public class CoinCounter : MonoBehaviour
     // Call this when the player collects a daily gift.
     public void AddDailyGift()
     {
-        int reward = Services.Config.Economy.dailyGift;
+        const int reward = 10;
+
         int currentCoins = Services.Save.GetInt("coins", 0);
 
         Services.Save.SetInt("coins", currentCoins + reward);
-        Show();
-    }
 
+        Show();
+
+        youaernedText.text = $"{reward}";
+
+        Debug.Log("Daily reward: 10 coins!");
+    }
     public void Show()
     {
         if (label != null)
             label.text = Services.Save.GetInt("coins", 0).ToString();
     }
-    
+
 }

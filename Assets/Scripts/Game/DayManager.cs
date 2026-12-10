@@ -9,6 +9,7 @@ public class DayManager : MonoBehaviour
     public GameObject endOfDayPanel;
     private CustomerMovement customerMovement;
     private CustomerSpawner customerSpawner;
+    private CoinCounter coinCounter;
 
     public bool dayEnded;
 
@@ -35,6 +36,9 @@ public class DayManager : MonoBehaviour
         customerSpawner = FindAnyObjectByType<CustomerSpawner>();
         customerMovement.StopMovement();
         customerSpawner.StopCurrentSequence();
+        coinCounter = FindAnyObjectByType<CoinCounter>();
+        coinCounter.AddDailyGift();
+        
 
     }
 }
