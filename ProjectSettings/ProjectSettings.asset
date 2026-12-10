@@ -631,7 +631,8 @@ PlayerSettings:
   webWasm2023: 0
   webEnableSubmoduleStrippingCompatibility: 0
   webProgressiveAssetLoading: 0
-  scriptingDefineSymbols: {}
+  scriptingDefineSymbols:
+    Android: UNITY_SERVICES_CORE;UNITY_AUTHENTICATION
   additionalCompilerArguments: {}
   platformArchitecture: {}
   scriptingBackend:

@@ -1,16 +1,17 @@
-
 using System;
 using System.Threading.Tasks;
 using UnityEngine;
 
 #if UNITY_SERVICES_CORE && UNITY_AUTHENTICATION
-UNITY_SERVICES_CORE;UNITY_AUTHENTICATION
 using Unity.Services.Core;
 using Unity.Services.Authentication;
+using Unity.Services.Core.Environments;
 #endif
 
 public static class Ugs
 {
+    public static string PlayerId { get; private set; } = "Not signed in";
+
     public static async Task<bool> StartAsync()
     {
 #if UNITY_SERVICES_CORE && UNITY_AUTHENTICATION
@@ -26,20 +27,22 @@ public static class Ugs
                 await AuthenticationService.Instance.SignInAnonymouslyAsync();
             }
 
-            Debug.Log($"Player ID: {AuthenticationService.Instance.PlayerId}");
+            PlayerId = AuthenticationService.Instance.PlayerId;
 
+            Debug.Log($"Player ID: {PlayerId}");
             return true;
         }
         catch (Exception e)
         {
+            PlayerId = "Offline";
             Debug.LogWarning($"Offline: {e.Message}");
             return false;
         }
 #else
-        Debug.LogWarning("Offline: Unity Gaming Services packages are not installed.");
+        PlayerId = "Offline";
+        Debug.LogWarning("UGS packages are not enabled.");
         await Task.CompletedTask;
         return false;
 #endif
     }
 }
-
