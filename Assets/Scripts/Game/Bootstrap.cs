@@ -1,6 +1,6 @@
+
 using UnityEngine;
 using UnityEngine.SceneManagement;
-
 
 // The only script in the Bootstrap scene, the first scene in the Scene List.
 public class Bootstrap : MonoBehaviour
@@ -9,22 +9,24 @@ public class Bootstrap : MonoBehaviour
 
     void Awake()
     {
-        DontDestroyOnLoad(gameObject);       // Services survives every scene change
+        DontDestroyOnLoad(gameObject);
         Application.targetFrameRate = 30;
 
-        // Initialize services in order
+        // Initialize existing game services
         Services.Save = new PlayerPrefsSaveService();
+
         if (economyConfig == null)
         {
             Debug.LogError("EconomyConfig is missing in Bootstrap!");
             return;
         }
+
         Services.Config = new ConfigService(economyConfig);
         Debug.Log("Economy reward: " + Services.Config.Economy.coinsPerLevel);
+
         Services.Settings = new PlayerPrefsSettingsService();
 
-        //Services.Save = new PlayerPrefsSaveService();
-        SceneManager.LoadScene("home");      // only now: the first screen
+        // Load the first screen
+        SceneManager.LoadScene("home");
     }
-
 }
