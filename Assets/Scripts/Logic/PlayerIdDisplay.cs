@@ -5,8 +5,9 @@ public class PlayerIdDisplay : MonoBehaviour
 {
     [SerializeField] private TMP_Text playerIdText;
 
-    void Start()
+    void Update()
     {
-        playerIdText.text = Ugs.PlayerId;
+        if (playerIdText != null && playerIdText.text != Ugs.PlayerId)
+            playerIdText.text = Ugs.PlayerId;
     }
 }

@@ -1,31 +1,38 @@
-
 using UnityEngine;
 
+// Each instance stays bound to one player, including outstanding async saves.
 public class PlayerPrefsSaveService : ISaveService
 {
-    public int GetInt(string key, int fallback = 0)
+    private const string ActiveKey = "account.activePlayer";
+    private readonly string prefix;
+    public PlayerPrefsSaveService() : this(PlayerPrefs.GetString(ActiveKey, "")) { }
+    public PlayerPrefsSaveService(string playerId)
     {
-        return PlayerPrefs.GetInt(key, fallback);
+        prefix = string.IsNullOrEmpty(playerId) ? "" : "player." + playerId + ".";
     }
-
-    public void SetInt(string key, int value)
+    public static void SelectPlayer(string playerId, bool migrateLegacy)
     {
-        PlayerPrefs.SetInt(key, value);
-
-        // Remember that this key changed locally.
-        PlayerPrefs.SetInt("dirty_" + key, 1);
-
+        // Legacy progress belongs only to the first automatically restored player.
+        if (migrateLegacy && !PlayerPrefs.HasKey(ActiveKey))
+        {
+            var target = new PlayerPrefsSaveService(playerId);
+            foreach (string key in new[] { "coins", "Level", "upgrade_level", "level_reward_claimed" })
+                if (PlayerPrefs.HasKey(key)) target.SetInt(key, PlayerPrefs.GetInt(key));
+        }
+        PlayerPrefs.SetString(ActiveKey, playerId);
         PlayerPrefs.Save();
     }
-
-    public bool IsDirty(string key)
+    public int GetInt(string key, int fallback = 0) => PlayerPrefs.GetInt(prefix + key, fallback);
+    public void SetInt(string key, int value)
     {
-        return PlayerPrefs.GetInt("dirty_" + key, 0) == 1;
+        PlayerPrefs.SetInt(prefix + key, value);
+        PlayerPrefs.SetInt(prefix + "dirty_" + key, 1);
+        PlayerPrefs.Save();
     }
-
+    public bool IsDirty(string key) => PlayerPrefs.GetInt(prefix + "dirty_" + key, 0) == 1;
     public void ClearDirty(string key)
     {
-        PlayerPrefs.SetInt("dirty_" + key, 0);
+        PlayerPrefs.SetInt(prefix + "dirty_" + key, 0);
         PlayerPrefs.Save();
     }
 }
