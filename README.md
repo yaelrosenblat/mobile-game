@@ -63,11 +63,11 @@ Gameplay keys are `coins`, `Level`, `upgrade_level`, and `level_reward_claimed`.
 
 Defaults above are declared in `EconomyConfig.cs`; values assigned in the Bootstrap asset take precedence. Do not commit passwords, service-account credentials or secrets.
 
-## Validation and remaining checks
+## Validation
 
-The account harness passed 11 checks for guest linking, account isolation, failed-password recovery, cloud failure, reconnect retry, and writes during an account switch. Run `dotnet run --project Tests/AccountHarness/AccountTests.csproj` with .NET 8. These use test doubles, not real UGS or Android. The team confirmed the account form appears in Unity. After initial reports of no errors, a later login attempt failed with error code 0; real-service sign-in and reinstall restoration remain unverified.
+The account harness passed 11 checks for guest linking, account isolation, failed-password recovery, cloud failure, reconnect retry, and writes during an account switch. Run `dotnet run --project Tests/AccountHarness/AccountTests.csproj` with .NET 8. These use test doubles, not real UGS or Android. Chen and Yael confirmed that registration, sign-in with the real Unity services, and progress restoration after Android reinstallation were tested successfully. The demonstration recording is available in the linked Google Drive folder.
 
-Use [ACCOUNT_TESTING.md](ACCOUNT_TESTING.md) for the full device checklist. Before calling the milestone complete, verify:
+Use [ACCOUNT_TESTING.md](ACCOUNT_TESTING.md) for the full device checklist. Acceptance checklist (account and reinstall checks confirmed by the team):
 
 - Player ID remains the same after guest registration and after login to the same account.
 - Actual changed progress appears under that Player ID in Cloud Save's `development` environment.
