@@ -2,7 +2,8 @@
     "name": "Services",
     "rootNamespace": "",
     "references": [
-        "GUID:be0d2672886cc45b2bcea5a5053a5347"
+        "GUID:be0d2672886cc45b2bcea5a5053a5347",
+        "GUID:b399f3936cd60e94780582a1435bc341"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],

@@ -1,9 +1,7 @@
 
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using System.Threading.Tasks;
 
-// The only script in the Bootstrap scene, the first scene in the Scene List.
 public class Bootstrap : MonoBehaviour
 {
     [SerializeField] private EconomyConfig economyConfig;
@@ -13,18 +11,15 @@ public class Bootstrap : MonoBehaviour
         DontDestroyOnLoad(gameObject);
         Application.targetFrameRate = 30;
 
-        // Initialize existing game services
+        // Initialize local saving and settings
         Services.Save = new PlayerPrefsSaveService();
+        Services.Settings = new PlayerPrefsSettingsService();
+
         if (economyConfig == null)
         {
             Debug.LogError("EconomyConfig is missing in Bootstrap!");
             return;
         }
-
-        Services.Config = new ConfigService(economyConfig);
-        Debug.Log("Economy reward: " + Services.Config.Economy.coinsPerLevel);
-
-        Services.Settings = new PlayerPrefsSettingsService();
 
         // Initialize Unity Gaming Services and sign in
         bool online = await Ugs.StartAsync();
@@ -33,14 +28,26 @@ public class Bootstrap : MonoBehaviour
 
         if (online)
         {
+            // Load and synchronize player progress
             var cloudSave = new CloudSaveGameService();
 
             await cloudSave.LoadAsync();
 
             Services.Save = cloudSave;
+
+            // Fetch remote economy settings
+            await RemoteConfigManager.FetchAsync(economyConfig);
         }
 
-        // Load the first screen after authentication attempt
+        // Initialize game configuration AFTER Remote Config
+        Services.Config = new ConfigService(economyConfig);
+
+        Debug.Log(
+            "Economy reward: " +
+            Services.Config.Economy.coinsPerLevel
+        );
+
+        // Load the first screen
         SceneManager.LoadScene("home");
     }
 }
