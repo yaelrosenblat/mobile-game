@@ -7,7 +7,7 @@ public class UpgradeManager : MonoBehaviour
 
     public int CurrentLevel { get; private set; }
 
-    private void Start()
+    private void Awake()
     {
         CurrentLevel = Services.Save.GetInt(UpgradeKey, 0);
     }
@@ -28,10 +28,8 @@ public class UpgradeManager : MonoBehaviour
         if (coins < cost)
             return false;
 
-        Services.Save.SetInt(CoinsKey, coins - cost);
-
         CurrentLevel++;
-        Services.Save.SetInt(UpgradeKey, CurrentLevel);
+        Services.Save.SetInts((CoinsKey, coins - cost), (UpgradeKey, CurrentLevel));
 
         return true;
     }

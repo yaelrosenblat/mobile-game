@@ -83,7 +83,7 @@ public class CustomerPoolingSystem : MonoBehaviour
         );
 
         customer.gameObject.SetActive(false);
-        poolSize++;
+        customers.Add(customer);
 
         Debug.Log("Customer pool increased: " + customers.Count);
     }

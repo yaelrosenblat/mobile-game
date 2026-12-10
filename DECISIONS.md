@@ -39,3 +39,9 @@
 **Chose:** Set `Application.targetFrameRate = 30` in `Bootstrap.Awake()`.
 
 **Why:** For a casual grocery management game, 30 FPS balances visual smoothness with a lower rendering workload. We considered battery use and device temperature when choosing the target.
+
+## 2026-12-10 — Resolve progress conflicts by cloud revision
+
+Each save contains the full grocery progress. The phone stores the cloud write lock it last saw. If the cloud is empty or still has that version, the phone can upload its pending progress. If another device has changed the cloud version, that cloud save wins as a whole. A new installation reads the returning account's cloud save before attempting an upload. A guest and a returning account have separate local saves.
+
+This keeps balances, upgrades and claimed rewards consistent. Adding the two balances could double a reward, and comparing phone clocks could reverse the order of two purchases. For existing cloud data, Unity's write lock rejects an intervening edit between our read and write. The next sync reads again. A revision ID also lets the phone recognize its own write after a lost network acknowledgement and keep subsequent offline edits.

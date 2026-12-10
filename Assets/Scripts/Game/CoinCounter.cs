@@ -22,8 +22,7 @@ public class CoinCounter : MonoBehaviour
         int reward = Services.Config.Economy.coinsPerLevel;
         int currentCoins = Services.Save.GetInt("coins", 0);
 
-        Services.Save.SetInt("coins", currentCoins + reward);
-        Services.Save.SetInt(rewardKey, 1);
+        Services.Save.SetInts(("coins", currentCoins + reward), (rewardKey, 1));
 
         Show();
     }

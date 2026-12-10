@@ -357,7 +357,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 162743886}
-        m_TargetAssemblyTypeName: ScreenFlow, Assembly-CSharp
+        m_TargetAssemblyTypeName: ScreenFlow, Game
         m_MethodName: LoadScene
         m_Mode: 5
         m_Arguments:
@@ -1019,7 +1019,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Add 10
+  m_text: Collect gift
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
@@ -1112,7 +1112,7 @@ GameObject:
   - component: {fileID: 1455872256}
   - component: {fileID: 1455872255}
   m_Layer: 5
-  m_Name: Add 10
+  m_Name: Collect gift
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1183,9 +1183,9 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 339128630}
-        m_TargetAssemblyTypeName: CoinCounter, Assembly-CSharp
-        m_MethodName: Add
-        m_Mode: 3
+        m_TargetAssemblyTypeName: CoinCounter, Game
+        m_MethodName: AddDailyGift
+        m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
@@ -1244,6 +1244,7 @@ GameObject:
   - component: {fileID: 1573862875}
   - component: {fileID: 1573862874}
   - component: {fileID: 1573862873}
+  - component: {fileID: 190600001}
   m_Layer: 5
   m_Name: SafeAreaPanel
   m_TagString: Untagged
@@ -1251,6 +1252,18 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
+--- !u!114 &190600001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1573862871}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b2a107eb3784b21ab42bc4c83fdabb0, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Game::AccountSettingsView
 --- !u!224 &1573862872
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1263,12 +1276,12 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1455872254}
-  - {fileID: 339128629}
   - {fileID: 36905460}
   - {fileID: 2002498363}
   - {fileID: 58403898}
   - {fileID: 110917139}
+  - {fileID: 1455872254}
+  - {fileID: 339128629}
   m_Father: {fileID: 412530485}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}

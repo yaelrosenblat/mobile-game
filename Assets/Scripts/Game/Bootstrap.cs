@@ -1,30 +1,45 @@
+using System.Collections;
+using System.Threading.Tasks;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-
-// The only script in the Bootstrap scene, the first scene in the Scene List.
 public class Bootstrap : MonoBehaviour
 {
     [SerializeField] private EconomyConfig economyConfig;
 
-    void Awake()
+    private IEnumerator Start()
     {
-        DontDestroyOnLoad(gameObject);       // Services survives every scene change
+        DontDestroyOnLoad(gameObject);
         Application.targetFrameRate = 30;
-
-        // Initialize services in order
-        Services.Save = new PlayerPrefsSaveService();
-        if (economyConfig == null)
-        {
-            Debug.LogError("EconomyConfig is missing in Bootstrap!");
-            return;
-        }
-        Services.Config = new ConfigService(economyConfig);
-        Debug.Log("Economy reward: " + Services.Config.Economy.coinsPerLevel);
+        var save = new CloudProgressSaveService();
+        var economy = Instantiate(economyConfig);
+        Services.Save = save;
         Services.Settings = new PlayerPrefsSettingsService();
+        Services.Config = new ConfigService(economy);
+        Services.Backend = new GameBackend(save, economyConfig, economy);
+        save.ProgressReplaced += RefreshScene;
 
-        //Services.Save = new PlayerPrefsSaveService();
-        SceneManager.LoadScene("home");      // only now: the first screen
+        Task startup = Services.Backend.RefreshAsync();
+        float deadline = Time.realtimeSinceStartup + 4f;
+        while (!startup.IsCompleted && Time.realtimeSinceStartup < deadline)
+            yield return null;
+        SceneManager.LoadScene("home");
+
+        while (true)
+        {
+            yield return new WaitForSecondsRealtime(4f);
+            Task sync = Services.Backend.RefreshAsync();
+            while (!sync.IsCompleted)
+                yield return null;
+        }
     }
 
+    private static void RefreshScene()
+    {
+        if (SceneManager.GetActiveScene().name == "Level")
+            SceneManager.LoadScene("Level");
+        else
+            foreach (var counter in FindObjectsByType<CoinCounter>(FindObjectsSortMode.None))
+                counter.Show();
+    }
 }

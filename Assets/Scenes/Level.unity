@@ -2520,7 +2520,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1007228649}
-        m_TargetAssemblyTypeName: ScreenFlow, Assembly-CSharp
+        m_TargetAssemblyTypeName: ScreenFlow, Game
         m_MethodName: LoadScene
         m_Mode: 5
         m_Arguments:
@@ -2698,7 +2698,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1856232306}
-        m_TargetAssemblyTypeName: LevelManager, Assembly-CSharp
+        m_TargetAssemblyTypeName: LevelManager, Game
         m_MethodName: LevelUp
         m_Mode: 1
         m_Arguments:
@@ -5080,7 +5080,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Game::UpgradeUI
   upgradeManager: {fileID: 327130625}
   upgradeButton: {fileID: 2032532188}
-  poolingSystem: {fileID: 528594794}
+  poolingSystem: {fileID: 626007193}
+  costLabel: {fileID: 1064831731}
 --- !u!4 &1871469832
 Transform:
   m_ObjectHideFlags: 0
