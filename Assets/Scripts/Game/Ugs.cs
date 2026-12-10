@@ -2,14 +2,18 @@
 using System;
 using System.Threading.Tasks;
 using UnityEngine;
+
+#if UNITY_SERVICES_CORE && UNITY_AUTHENTICATION
+UNITY_SERVICES_CORE;UNITY_AUTHENTICATION
 using Unity.Services.Core;
-using Unity.Services.Core.Environments;
 using Unity.Services.Authentication;
+#endif
 
 public static class Ugs
 {
     public static async Task<bool> StartAsync()
     {
+#if UNITY_SERVICES_CORE && UNITY_AUTHENTICATION
         try
         {
             var options = new InitializationOptions()
@@ -31,5 +35,11 @@ public static class Ugs
             Debug.LogWarning($"Offline: {e.Message}");
             return false;
         }
+#else
+        Debug.LogWarning("Offline: Unity Gaming Services packages are not installed.");
+        await Task.CompletedTask;
+        return false;
+#endif
     }
 }
+

@@ -1,0 +1,25 @@
+generatorName: csharp-unity
+inputSpec: ./live-releases-admin-api.yaml
+outputDir: .
+packageName: com.unity.services.core.live_releases_api
+additionalProperties:
+    packageVersion: "1.0.0"
+    unityPackageNamespace: "Unity.Services.Core.Releases.Client"
+    unityServiceName: "Releases"
+    unityPackageDescription: Live Releases and Targeting Rules Admin API.
+    useUnityAuthentication: false
+    usePhpStyleQueryParams: false
+    internalAccessOnly: [services, apis, http, jsonobject, models]
+    releaseDate: 2026-03-30
+    generateMarkdownDocumentation: false
+    createClientInstances: false
+    outputFormat: code-only
+x-recipeEngine:
+    trackedDir: "./Packages/Public/com.unity.services.core/Editor/Core/Releases/Client"
+    moveGeneratorFiles: false
+    preProcessCommands:
+        - /bin/bash -c "pushd ../Editor/Core/Releases/Client/ ; find . -type f ! -name '*.meta' -delete ; popd"
+    postProcessCommands:
+        - cp -r ./com.unity.services.core.live_releases_api/Runtime/* ../Editor/Core/Releases/Client
+        - rm -r ./com.unity.services.core.live_releases_api || true
+        - echo "Done generating package, nothing else to do here."
