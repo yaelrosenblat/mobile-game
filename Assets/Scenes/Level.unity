@@ -2599,7 +2599,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Game::CoinCounter
   label: {fileID: 1366614174}
-  youaernedText: {fileID: 0}
+  youaernedText: {fileID: 1684201447}
 --- !u!4 &1058928180
 Transform:
   m_ObjectHideFlags: 0
