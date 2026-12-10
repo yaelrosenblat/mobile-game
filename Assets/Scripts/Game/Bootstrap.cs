@@ -15,7 +15,6 @@ public class Bootstrap : MonoBehaviour
 
         // Initialize existing game services
         Services.Save = new PlayerPrefsSaveService();
-
         if (economyConfig == null)
         {
             Debug.LogError("EconomyConfig is missing in Bootstrap!");
@@ -31,6 +30,15 @@ public class Bootstrap : MonoBehaviour
         bool online = await Ugs.StartAsync();
 
         Debug.Log("UGS online: " + online);
+
+        if (online)
+        {
+            var cloudSave = new CloudSaveGameService();
+
+            await cloudSave.LoadAsync();
+
+            Services.Save = cloudSave;
+        }
 
         // Load the first screen after authentication attempt
         SceneManager.LoadScene("home");

@@ -1,5 +1,4 @@
 using UnityEngine;
-// PlayerPrefsSaveService.cs: today's "how", saved on the phone
 public class PlayerPrefsSaveService : ISaveService
 {
     public int GetInt(string key, int fallback = 0) => PlayerPrefs.GetInt(key, fallback);
