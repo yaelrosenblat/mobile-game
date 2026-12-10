@@ -39,3 +39,16 @@
 **Chose:** Set `Application.targetFrameRate = 30` in `Bootstrap.Awake()`.
 
 **Why:** For a casual grocery management game, 30 FPS balances visual smoothness with a lower rendering workload. We considered battery use and device temperature when choosing the target.
+
+
+## 2026-12-10 — Account linking and per-player progress
+
+**Chose:** Link a guest to username/password credentials without replacing the Player ID. Keep local progress and dirty flags under each Player ID. Finish active cloud operations before changing accounts.
+
+**Conflict rule:** For the selected player, locally dirty keys win; otherwise downloaded cloud keys win. Missing cloud keys use that player's local value or default. Never merge another player's cache. Clear a dirty flag only after successful upload of the same current value.
+
+**Why:** Preserve guest progress on registration and prevent an unrelated guest or previous account from overwriting progress restored after reinstall. This retains the team's existing per-key policy; simultaneous multi-device edits are not transactionally resolved.
+
+**AI:** Chen used ChatGPT to implement the account integration and prepare automated test doubles. Unity/device acceptance checks are documented separately and remain pending.
+
+**Who:** Chen Weiss.
