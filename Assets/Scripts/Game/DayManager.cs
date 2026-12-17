@@ -6,12 +6,17 @@ public class DayManager : MonoBehaviour
 {
     [Header("Day Settings")]
     [SerializeField] private float dayDuration = 20f;
+    [SerializeField] private int dayNumber = 1;
+
     public GameObject endOfDayPanel;
+
     private CustomerMovement customerMovement;
     private CustomerSpawner customerSpawner;
     private CoinCounter coinCounter;
 
     public bool dayEnded;
+
+    private float dayStartTime;
 
     private void Start()
     {
@@ -21,6 +26,11 @@ public class DayManager : MonoBehaviour
 
     private IEnumerator StartDay()
     {
+        dayStartTime = Time.time;
+
+        // Send day_started event
+        Services.Analytics?.RecordDayStarted(dayNumber);
+
         yield return new WaitForSeconds(dayDuration);
 
         EndDay();
@@ -31,14 +41,30 @@ public class DayManager : MonoBehaviour
         if (dayEnded) return;
 
         dayEnded = true;
+
+        // Send day_completed event
+        float duration = Time.time - dayStartTime;
+
+        Services.Analytics?.RecordDayCompleted(
+            dayNumber,
+            true,
+            duration
+        );
+
         endOfDayPanel.SetActive(true);
+
         customerMovement = FindAnyObjectByType<CustomerMovement>();
         customerSpawner = FindAnyObjectByType<CustomerSpawner>();
-        customerMovement.StopMovement();
-        customerSpawner.StopCurrentSequence();
-        coinCounter = FindAnyObjectByType<CoinCounter>();
-        coinCounter.AddDailyGift();
-        
 
+        if (customerMovement != null)
+            customerMovement.StopMovement();
+
+        if (customerSpawner != null)
+            customerSpawner.StopCurrentSequence();
+
+        coinCounter = FindAnyObjectByType<CoinCounter>();
+
+        if (coinCounter != null)
+            coinCounter.AddDailyGift();
     }
 }
