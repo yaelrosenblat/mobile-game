@@ -1365,7 +1365,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1007228649}
         m_TargetAssemblyTypeName: ScreenFlow, Game
-        m_MethodName: ToggleUpgradeShop
+        m_MethodName: TogglePopup
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -2343,7 +2343,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1007228649}
         m_TargetAssemblyTypeName: ScreenFlow, Game
-        m_MethodName: ToggleUpgradeShop
+        m_MethodName: TogglePopup
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -2420,7 +2420,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4777ac3de460b70459ef6d54ef50e30a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ScreenFlow
-  _popUp: {fileID: 0}
+  _popUp: {fileID: 316354326}
 --- !u!4 &1007228650
 Transform:
   m_ObjectHideFlags: 0
