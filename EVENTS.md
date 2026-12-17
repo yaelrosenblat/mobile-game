@@ -1,12 +1,14 @@
 # Analytics Event Plan – Little Grocery Shop
 
-## Purpose
+## Project Overview
 
-The purpose of this event plan is to measure player engagement, mini-game performance, store progression, and daily retention in Little Grocery Shop.
+The analytics implementation for Little Grocery Shop was completed using Unity Gaming Services Analytics and Remote Config.
 
-These analytics events will help us understand how players interact with the supermarket, whether they complete mini-games, and how they progress through the game.
+The system tracks player engagement, mini-game performance, store progression, daily gameplay activity, and Remote Config assignments.
 
-## Events
+All custom analytics events were configured in the Unity Dashboard under the `development` environment and integrated into the game through the `IAnalyticsService` interface.
+
+## Implemented Analytics Events
 
 ### 1. game_started
 
@@ -71,27 +73,81 @@ These analytics events will help us understand how players interact with the sup
 
 ### 7. config_assigned
 
-**Description:** Triggered when a player receives a Remote Config Game Override assignment.
+**Description:** Tracks the Remote Config Game Override assignment received by a player.
 
 **Parameters:**
 - `assignmentId` – String: Identifier of the Game Override assignment.
 - `player_level` – Integer: The player's current level.
 
-**Question answered:** Which Game Override variation was assigned to each player?
+**Question answered:** Which Game Override assignment was received by each player?
+
+### 8. day_started
+
+**Description:** Triggered when a new in-game day begins.
+
+**Parameters:**
+- `day_number` – Integer: The current in-game day number.
+
+**Question answered:** How many players begin a new in-game day?
+
+### 9. day_completed
+
+**Description:** Triggered when an in-game day finishes.
+
+**Parameters:**
+- `day_number` – Integer: The completed in-game day number.
+- `success` – Boolean: Whether the day was completed successfully.
+- `duration_seconds` – Float: Duration of the in-game day.
+
+**Question answered:** How many players complete their in-game days, and how long does completion take?
 
 ## Conversion Funnel
 
-### Mini-Game Engagement Funnel
+### Daily Player Engagement Funnel
 
-The funnel measures how players progress through the main gameplay loop.
+A conversion funnel was configured in the Unity Analytics Dashboard to measure daily player engagement.
+
+The funnel consists of the following events in order:
 
 1. `game_started` – Player starts the game.
-2. `minigame_started` – Player starts a mini-game.
-3. `minigame_completed` – Player completes a mini-game.
-4. `shelf_restocked` – Player successfully restocks a shelf.
+2. `day_started` – Player begins an in-game day.
+3. `day_completed` – Player completes an in-game day.
+4. `daily_reward_claimed` – Player claims the daily reward.
 
-**Goal:** Identify where players stop progressing through the main gameplay loop and measure the percentage of players who successfully reach the shelf-restocking stage.
+**Goal:** Identify where players stop progressing through the daily gameplay cycle and measure the percentage of players who complete the cycle and claim their rewards.
 
-## Analytics Environment
+## Remote Config Game Override
 
-All custom analytics events will be configured and tested in the Unity Gaming Services Event Manager under the `development` environment.
+A Game Override was configured in the `development` environment using the existing Remote Config key `coinsPerLevel`.
+
+The experiment compares two configurations:
+
+| Group | coinsPerLevel |
+|---|---:|
+| Control | 50 |
+| Treatment | 75 |
+
+The intended audience allocation is 50% control and 50% treatment.
+
+The purpose of this experiment is to evaluate whether increasing the number of coins earned per level improves player engagement and progression.
+
+The `config_assigned` event is used to track Remote Config assignments.
+
+## Analytics Architecture and Consent
+
+Analytics functionality is implemented through the `IAnalyticsService` interface and the `UnityAnalyticsService` implementation.
+
+Gameplay scripts communicate with the analytics interface rather than calling the Unity Analytics SDK directly.
+
+Analytics data collection is controlled through the consent mechanism initialized by Bootstrap.
+
+This separation keeps analytics code organized and makes the system easier to maintain.
+
+## Analytics Environment and Testing
+
+All custom events were configured in Unity Gaming Services under the `development` environment.
+
+The game was run in Unity to test the analytics integration and verify that gameplay events could be recorded.
+
+The Event Browser and Analytics Funnel were used to inspect analytics data and evaluate player progression.
+

@@ -52,3 +52,22 @@
 **AI:** Chen used ChatGPT to implement the account integration and prepare automated test doubles. Unity/device acceptance checks are documented separately and remain pending.
 
 **Who:** Chen Weiss.
+
+
+
+
+## 2026-12-17 — Test economy rewards using a Remote Config Game Override
+
+**Options:** Keep the coins earned per level fixed at 50; increase the reward to 75 for all players; use a Game Override to compare two player groups.
+
+**Chose:** Use a Unity Remote Config Game Override in the `development` environment with the existing `coinsPerLevel` key. The control group receives 50 coins per level, while the treatment group receives 75 coins per level. The intended audience allocation is 50% control and 50% treatment.
+
+**Why:** The experiment allows the team to evaluate whether increasing level rewards encourages players to continue playing, complete more mini-games, and progress further through the supermarket simulator. Using separate groups makes it possible to compare player behavior without changing the reward for everyone.
+
+**Success metric:** Average number of mini-games completed per player.
+
+**Guard metric:** Mini-game completion rate must not decrease by more than 5 percentage points compared with the control group.
+
+**AI:** Used ChatGPT to help plan the Remote Config experiment, define the metrics, and document the decision.
+
+**Who:** Yael Rosenblat, Chen Weiss, May Solomon.
