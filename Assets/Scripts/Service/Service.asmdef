@@ -4,7 +4,10 @@
     "references": [
         "GUID:be0d2672886cc45b2bcea5a5053a5347",
         "GUID:b399f3936cd60e94780582a1435bc341",
-        "Unity.Services.Authentication"
+        "GUID:5540e30183c82e84b954c033c388e06c",
+        "GUID:5e0b455853cd340e0813387221dfd501",
+        "GUID:0e3c3eb7c9e204d9a971561df3498313",
+        "GUID:1104de264d522446f8274872ebf70b3d"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],

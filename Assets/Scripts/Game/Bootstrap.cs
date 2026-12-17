@@ -6,6 +6,9 @@ public class Bootstrap : MonoBehaviour
 {
     [SerializeField] private EconomyConfig economyConfig;
 
+    // Analytics consent: false by default.
+    [SerializeField] private bool analyticsConsentGranted = false;
+
     async void Awake()
     {
         DontDestroyOnLoad(gameObject);
@@ -28,6 +31,12 @@ public class Bootstrap : MonoBehaviour
 
         if (online)
         {
+            // Initialize Analytics after UGS
+            Services.Analytics = new UnityAnalyticsService();
+
+            Services.Analytics.Initialize();
+            Services.Analytics.SetConsent(analyticsConsentGranted);
+
             // Load and synchronize player progress
             var cloudSave = new CloudSaveGameService();
 
@@ -50,20 +59,34 @@ public class Bootstrap : MonoBehaviour
         // Load the first screen
         SceneManager.LoadScene("home");
     }
+
     private float nextSync;
     private bool syncing;
+
     private async void Update()
     {
-        if (syncing || Ugs.Busy || Time.unscaledTime < nextSync) return;
+        if (syncing || Ugs.Busy || Time.unscaledTime < nextSync)
+            return;
+
         nextSync = Time.unscaledTime + 15f;
+
         var save = Services.Save as CloudSaveGameService;
-        if (save == null) return;
+
+        if (save == null)
+            return;
+
         syncing = true;
+
         try
         {
-            if (save.CloudReady) await save.FlushAsync();
-            else await save.LoadAsync();
+            if (save.CloudReady)
+                await save.FlushAsync();
+            else
+                await save.LoadAsync();
         }
-        finally { syncing = false; }
+        finally
+        {
+            syncing = false;
+        }
     }
 }
