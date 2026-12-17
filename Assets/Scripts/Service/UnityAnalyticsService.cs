@@ -1,32 +1,23 @@
 
 using UnityEngine;
-using Unity.Services.Core;
 using Unity.Services.Analytics;
-using System.Threading.Tasks;
 
 public class UnityAnalyticsService : IAnalyticsService
 {
     private bool isInitialized = false;
     private bool hasConsent = false;
 
-    public async void Initialize()
+    // UGS is initialized by Bootstrap before this method is called.
+    public void Initialize()
     {
-        try
-        {
-            await UnityServices.InitializeAsync();
-            isInitialized = true;
+        isInitialized = true;
 
-            if (hasConsent)
-            {
-                AnalyticsService.Instance.StartDataCollection();
-            }
-
-            Debug.Log("Analytics initialized successfully.");
-        }
-        catch (System.Exception e)
+        if (hasConsent)
         {
-            Debug.LogError("Analytics initialization failed: " + e.Message);
+            AnalyticsService.Instance.StartDataCollection();
         }
+
+        Debug.Log("Analytics initialized successfully.");
     }
 
     public void SetConsent(bool consentGranted)
@@ -46,9 +37,12 @@ public class UnityAnalyticsService : IAnalyticsService
         }
     }
 
-    public void RecordLevelCompleted(int levelIndex, string result, float timeSeconds)
+    public void RecordLevelCompleted(
+        int levelIndex,
+        string result,
+        float timeSeconds)
     {
-        if (!isInitialized || !hasConsent)
+        if (!CanRecord())
             return;
 
         AnalyticsService.Instance.RecordEvent(
@@ -63,7 +57,7 @@ public class UnityAnalyticsService : IAnalyticsService
 
     public void RecordTutorialCompleted()
     {
-        if (!isInitialized || !hasConsent)
+        if (!CanRecord())
             return;
 
         AnalyticsService.Instance.RecordEvent("tutorial_completed");
@@ -71,9 +65,14 @@ public class UnityAnalyticsService : IAnalyticsService
 
     public void RecordEvent(string eventName)
     {
-        if (!isInitialized || !hasConsent)
+        if (!CanRecord())
             return;
 
         AnalyticsService.Instance.RecordEvent(eventName);
+    }
+
+    private bool CanRecord()
+    {
+        return isInitialized && hasConsent;
     }
 }
