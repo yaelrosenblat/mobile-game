@@ -33,6 +33,7 @@ public class UpgradeManager : MonoBehaviour
         CurrentLevel++;
         Services.Save.SetInt(UpgradeKey, CurrentLevel);
 
+        Services.Analytics?.Track("upgrade_purchased", Services.Save.GetInt("Level", 1), "upgrade_cost", cost);
         return true;
     }
 }

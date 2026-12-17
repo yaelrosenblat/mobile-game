@@ -52,3 +52,9 @@
 **AI:** Chen used ChatGPT to implement the account integration and prepare automated test doubles. Unity/device acceptance checks are documented separately and remain pending.
 
 **Who:** Chen Weiss.
+
+## 2026-12-17 — Test the level reward in development
+
+Proposed Game Override: M7 Level Reward. Keep the integer key `coinsPerLevel` at 50 for the control group. Target 50% of development players with 75 coins. Leave dailyGift and customersPerUpgrade unchanged. Verify the live allocation in the dashboard before interpreting results.
+
+The first upgrade costs 100 coins. A larger level reward may encourage players to return to the shop sooner. Compare the percentage of assigned players who buy an upgrade within 24 hours of their first level reward (upgrade_purchased after level_reward_claimed). Target a gain of at least 5 percentage points over control. Guardrail: the percentage of day starters who finish a day within 10 minutes must not fall below control. Count unique players per group, exclude missing assignments and keep the control if the guardrail fails or evidence is insufficient. Use the served reward to identify the group and assignmentId to trace the fetch.

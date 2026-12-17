@@ -16,6 +16,7 @@ public class DayManager : MonoBehaviour
     private void Start()
     {
         endOfDayPanel.SetActive(false);
+        Services.Analytics?.Track("day_started", Services.Save.GetInt("Level", 1));
         StartCoroutine(StartDay());
     }
 
@@ -31,13 +32,14 @@ public class DayManager : MonoBehaviour
         if (dayEnded) return;
 
         dayEnded = true;
+        Services.Analytics?.Track("day_completed", Services.Save.GetInt("Level", 1));
         endOfDayPanel.SetActive(true);
         customerMovement = FindAnyObjectByType<CustomerMovement>();
         customerSpawner = FindAnyObjectByType<CustomerSpawner>();
-        customerMovement.StopMovement();
-        customerSpawner.StopCurrentSequence();
+        if (customerMovement != null) customerMovement.StopMovement();
+        if (customerSpawner != null) customerSpawner.StopCurrentSequence();
         coinCounter = FindAnyObjectByType<CoinCounter>();
-        coinCounter.AddDailyGift();
+        if (coinCounter != null) coinCounter.AddDailyGift();
         
 
     }

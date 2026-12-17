@@ -6,6 +6,25 @@ Team: [Yael Rosenblat] · [Chen Weiss] · [May Solomon] Course: Mobile Game Deve
 
 Managing a grocery store. Ensuring the shelves are full and the customers are satisfied
 
+## Milestone 7 — Measure it, then test it
+
+See [event schemas and funnel](EVENTS.md) and [experiment design](DECISIONS.md). Open Bootstrap in Unity 6000.6.7f1. Choose Allow for the development test. Declining must leave gameplay available with no custom analytics. Bootstrap sets Unity consent before UGS starts. Gameplay uses Services.Analytics through IAnalyticsService.
+
+### Development validation — pending live verification
+
+1. Register the event names and parameters in Event Manager. Verify the development default for coinsPerLevel is 50. Create M7 Level Reward with a 50% audience and integer override 75. Keep production unchanged.
+2. With consent, launch online, enter Level, wait for the day to finish and collect the level reward. Buy an upgrade when eligible. Verify the saved balance against the served reward. Check config_assigned has a real assignmentId and coins_per_level. Cached and failed fetches must not create fresh assignments.
+3. In Event Browser check at least five distinct valid custom events. Build the ordered funnel from EVENTS.md. Capture both views with the development environment visible. Exclude personal identifiers.
+4. Repeat after declining consent and check that no new custom events appear for that run. Test an offline launch as well.
+
+### Event Browser evidence
+
+Pending a real development capture. Replace this line with the image before submission.
+
+### Funnel evidence
+
+Pending a real dashboard capture. Replace this line with the image before submission.
+
 ## Milestone 6 — Data flow v2
 
 ```mermaid
@@ -84,7 +103,7 @@ Use [ACCOUNT_TESTING.md](ACCOUNT_TESTING.md) for the full device checklist. Acce
 
 Show the same Player ID and changed gameplay values before uninstall and after reinstall/sign-in. Keep the password private. Confirm cloud synchronization before uninstalling.
 
-## Submission
+## Milestone 6 submission (historical)
 
 One team member submits the team name and repository URL on Moodle. The submission branch is **`milestone-6`**. Deadline: **2026-12-10 at 23:59 (Israel time)**; do not commit to this branch after the deadline. Every contributor commits under their own identity.
 

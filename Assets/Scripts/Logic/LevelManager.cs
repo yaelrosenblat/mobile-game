@@ -24,6 +24,7 @@ public class LevelManager : MonoBehaviour
 
         Services.Save.SetInt(LevelKey, CurrentLevel);
         Services.Save.SetInt("level_reward_claimed", 0);
+        Services.Analytics?.Track("level_up", CurrentLevel);
         OnLevelChanged?.Invoke(CurrentLevel);
 
 

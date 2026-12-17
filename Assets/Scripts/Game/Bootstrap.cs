@@ -6,8 +6,28 @@ public class Bootstrap : MonoBehaviour
 {
     [SerializeField] private EconomyConfig economyConfig;
 
-    // Analytics consent: false by default.
-    [SerializeField] private bool analyticsConsentGranted = false;
+    private bool choosing;
+    private bool granted;
+
+    private void OnGUI()
+    {
+        if (!choosing) return;
+        var previous = GUI.matrix;
+        float scale = Mathf.Min(Screen.width / 360f, Screen.height / 260f);
+        GUI.matrix = Matrix4x4.TRS(new Vector3(Screen.width / 2f, Screen.height / 2f, 0),
+            Quaternion.identity, new Vector3(scale, scale, 1));
+        GUI.Box(new Rect(-170, -110, 340, 220), "Optional analytics");
+        var label = new GUIStyle(GUI.skin.label) { wordWrap = true, alignment = TextAnchor.MiddleCenter, fontSize = 15 };
+        GUI.Label(new Rect(-152, -86, 304, 116),
+            "Share gameplay, reward and experiment data with Unity Analytics for this session to help improve the game? You can play either way.", label);
+        if (GUI.Button(new Rect(-151, 42, 142, 48), "No thanks")) choosing = false;
+        if (GUI.Button(new Rect(9, 42, 142, 48), "Allow"))
+        {
+            granted = true;
+            choosing = false;
+        }
+        GUI.matrix = previous;
+    }
 
     async void Awake()
     {
@@ -24,7 +44,13 @@ public class Bootstrap : MonoBehaviour
             return;
         }
 
-        // Initialize Unity Gaming Services and sign in
+        economyConfig = Instantiate(economyConfig);
+        Services.Analytics = new UnityAnalyticsService();
+        choosing = true;
+        while (this && choosing) await System.Threading.Tasks.Task.Yield();
+        if (!this) return;
+        Services.Analytics.SetConsent(granted);
+
         bool online = await Ugs.StartAsync();
 
         Debug.Log("UGS online: " + online);
@@ -32,10 +58,7 @@ public class Bootstrap : MonoBehaviour
         if (online)
         {
             // Initialize Analytics after UGS
-            Services.Analytics = new UnityAnalyticsService();
-
             Services.Analytics.Initialize();
-            Services.Analytics.SetConsent(analyticsConsentGranted);
 
             // Load and synchronize player progress
             var cloudSave = new CloudSaveGameService();
@@ -44,6 +67,7 @@ public class Bootstrap : MonoBehaviour
 
             Services.Save = cloudSave;
 
+            Services.Analytics.Track("game_started", Services.Save.GetInt("Level", 1));
             // Fetch remote economy settings
             await RemoteConfigManager.FetchAsync(economyConfig);
         }

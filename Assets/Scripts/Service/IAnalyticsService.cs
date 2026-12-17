@@ -1,11 +1,7 @@
-
 public interface IAnalyticsService
 {
     void Initialize();
-    void SetConsent(bool consentGranted);
-
-    void RecordLevelCompleted(int levelIndex, string result, float timeSeconds);
-    void RecordTutorialCompleted();
-
-    void RecordEvent(string eventName);
+    void SetConsent(bool granted);
+    void Track(string eventName, int playerLevel, string parameter = null, int value = 0);
+    void RecordAssignment(string assignmentId, int playerLevel, int coinsPerLevel);
 }

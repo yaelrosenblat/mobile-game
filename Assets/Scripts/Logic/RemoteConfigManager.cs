@@ -20,12 +20,20 @@ public static class RemoteConfigManager
         // Keep ScriptableObject values as defaults.
         try
         {
-            await RemoteConfigService.Instance.FetchConfigsAsync(
-                new UserAttributes(),
-                new AppAttributes()
-            );
+            var service = RemoteConfigService.Instance;
+            bool fresh = false;
+            void OnFetch(ConfigResponse response) => fresh = response.requestOrigin == ConfigOrigin.Remote;
+            service.FetchCompleted += OnFetch;
+            try
+            {
+                await service.FetchConfigsAsync(new UserAttributes(), new AppAttributes());
+            }
+            finally
+            {
+                service.FetchCompleted -= OnFetch;
+            }
 
-            var remote = RemoteConfigService.Instance.appConfig;
+            var remote = service.appConfig;
 
             config.coinsPerLevel =
                 remote.GetInt("coinsPerLevel", config.coinsPerLevel);
@@ -35,6 +43,10 @@ public static class RemoteConfigManager
 
             config.customersPerUpgrade =
                 remote.GetInt("customersPerUpgrade", config.customersPerUpgrade);
+
+            if (fresh)
+                Services.Analytics?.RecordAssignment(remote.assignmentId,
+                    Services.Save.GetInt("Level", 1), config.coinsPerLevel);
 
             Debug.Log("Remote Config fetched successfully!");
             Debug.Log("Coins per level: " + config.coinsPerLevel);

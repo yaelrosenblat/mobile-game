@@ -1,23 +1,11 @@
-
 using UnityEngine;
 
+// Preserve the existing component and UnityEvent binding without synthetic results.
 public class LevelAnalytics : MonoBehaviour
 {
-    private IAnalyticsService analytics;
-
-    private void Awake()
-    {
-        analytics = new UnityAnalyticsService();
-    }
-
     public void CompleteLevel()
     {
-        analytics.RecordLevelCompleted(
-            levelIndex: 4,
-            result: "won",
-            timeSeconds: 73f
-        );
-
-        analytics.RecordTutorialCompleted();
+        if (Services.Save != null)
+            Services.Analytics?.Track("level_completed", Services.Save.GetInt("Level", 1));
     }
 }

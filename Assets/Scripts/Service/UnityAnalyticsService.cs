@@ -1,78 +1,48 @@
-
+using System;
 using UnityEngine;
+using UnityEngine.UnityConsent;
 using Unity.Services.Analytics;
 
-public class UnityAnalyticsService : IAnalyticsService
+public sealed class UnityAnalyticsService : IAnalyticsService
 {
-    private bool isInitialized = false;
-    private bool hasConsent = false;
+    private bool initialized;
+    private bool allowed;
 
-    // UGS is initialized by Bootstrap before this method is called.
-    public void Initialize()
+    public void Initialize() => initialized = true;
+
+    public void SetConsent(bool granted)
     {
-        isInitialized = true;
+        allowed = false;
+        var state = EndUserConsent.GetConsentState();
+        state.AnalyticsIntent = granted ? ConsentStatus.Granted : ConsentStatus.Denied;
+        EndUserConsent.SetConsentState(state);
+        allowed = granted;
+    }
 
-        if (hasConsent)
+    public void Track(string eventName, int playerLevel, string parameter = null, int value = 0)
+    {
+        Send(eventName, playerLevel, parameter, value, null);
+    }
+
+    public void RecordAssignment(string assignmentId, int playerLevel, int coinsPerLevel)
+    {
+        if (!string.IsNullOrWhiteSpace(assignmentId))
+            Send("config_assigned", playerLevel, "coins_per_level", coinsPerLevel, assignmentId);
+    }
+
+    private void Send(string name, int level, string key, int value, string assignment)
+    {
+        if (!initialized || !allowed) return;
+        try
         {
-            AnalyticsService.Instance.StartDataCollection();
+            var data = new CustomEvent(name) { { "player_level", level } };
+            if (key != null) data.Add(key, value);
+            if (assignment != null) data.Add("assignmentId", assignment);
+            AnalyticsService.Instance.RecordEvent(data);
         }
-
-        Debug.Log("Analytics initialized successfully.");
-    }
-
-    public void SetConsent(bool consentGranted)
-    {
-        hasConsent = consentGranted;
-
-        if (!isInitialized)
-            return;
-
-        if (consentGranted)
+        catch (Exception error)
         {
-            AnalyticsService.Instance.StartDataCollection();
+            Debug.LogWarning("Could not record " + name + ": " + error.Message);
         }
-        else
-        {
-            AnalyticsService.Instance.StopDataCollection();
-        }
-    }
-
-    public void RecordLevelCompleted(
-        int levelIndex,
-        string result,
-        float timeSeconds)
-    {
-        if (!CanRecord())
-            return;
-
-        AnalyticsService.Instance.RecordEvent(
-            new CustomEvent("level_completed")
-            {
-                { "level_index", levelIndex },
-                { "result", result },
-                { "time_sec", timeSeconds }
-            }
-        );
-    }
-
-    public void RecordTutorialCompleted()
-    {
-        if (!CanRecord())
-            return;
-
-        AnalyticsService.Instance.RecordEvent("tutorial_completed");
-    }
-
-    public void RecordEvent(string eventName)
-    {
-        if (!CanRecord())
-            return;
-
-        AnalyticsService.Instance.RecordEvent(eventName);
-    }
-
-    private bool CanRecord()
-    {
-        return isInitialized && hasConsent;
     }
 }

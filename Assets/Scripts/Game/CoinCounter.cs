@@ -25,6 +25,7 @@ public class CoinCounter : MonoBehaviour
 
         Services.Save.SetInt("coins", currentCoins + reward);
         Services.Save.SetInt(rewardKey, 1);
+        Services.Analytics?.Track("level_reward_claimed", Services.Save.GetInt("Level", 1), "reward_amount", reward);
 
         Show();
     }
@@ -40,7 +41,8 @@ public class CoinCounter : MonoBehaviour
 
         Show();
 
-        youaernedText.text = $"{reward}";
+        Services.Analytics?.Track("daily_reward_claimed", Services.Save.GetInt("Level", 1), "reward_amount", reward);
+        if (youaernedText != null) youaernedText.text = $"{reward}";
 
         Debug.Log("Daily reward: 10 coins!");
     }
