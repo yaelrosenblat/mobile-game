@@ -19,11 +19,15 @@ See [event schemas and funnel](EVENTS.md) and [experiment design](DECISIONS.md).
 
 ### Event Browser evidence
 
-Pending a real development capture. Replace this line with the image before submission.
+![Event Browser showing five rejected custom events](Documents/M7/event-browser.webp)
+
+The development capture shows five custom events received under Invalid Events. At capture time, the daily reward schema was inactive, three schemas were missing and game_started reported a player_level validation issue. This capture does not establish successful validation. User IDs are hidden.
 
 ### Funnel evidence
 
-Pending a real dashboard capture. Replace this line with the image before submission.
+![Daily Player Engagement funnel in development](Documents/M7/funnel.webp)
+
+The configured sequence is game_started → day_started → day_completed → daily_reward_claimed.
 
 ## Milestone 6 — Data flow v2
 
