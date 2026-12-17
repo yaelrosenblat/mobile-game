@@ -63,6 +63,8 @@ public class Bootstrap : MonoBehaviour
     private float nextSync;
     private bool syncing;
 
+
+    
     private async void Update()
     {
         if (syncing || Ugs.Busy || Time.unscaledTime < nextSync)
