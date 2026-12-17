@@ -154,4 +154,35 @@ public class UnityAnalyticsService : IAnalyticsService
     {
         return isInitialized && hasConsent;
     }
+
+
+    public void RecordDayStarted(int dayNumber)
+    {
+        if (!CanRecord()) return;
+
+        AnalyticsService.Instance.RecordEvent(
+            new CustomEvent("day_started")
+            {
+            { "day_number", dayNumber }
+            }
+        );
+    }
+
+    public void RecordDayCompleted(
+        int dayNumber,
+        bool success,
+        float durationSeconds)
+    {
+        if (!CanRecord()) return;
+
+        AnalyticsService.Instance.RecordEvent(
+            new CustomEvent("day_completed")
+            {
+            { "day_number", dayNumber },
+            { "success", success },
+            { "duration_seconds", durationSeconds }
+            }
+        );
+    }
+
 }

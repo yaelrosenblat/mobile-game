@@ -25,4 +25,14 @@ public interface IAnalyticsService
     void RecordTutorialCompleted();
 
     void RecordEvent(string eventName);
+
+
+    void RecordDayStarted(int dayNumber);
+
+    void RecordDayCompleted(
+        int dayNumber,
+        bool success,
+        float durationSeconds
+    );
+
 }
