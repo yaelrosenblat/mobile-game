@@ -1,13 +1,13 @@
 # Little Grocery Store — event plan
 
-Create these custom events in Event Manager in **development**. Every event includes `player_level` (Integer), the saved level at the time of the action. Parameters below are additional. Names are case-sensitive. Send only with consent.
+Create these custom events in Event Manager in **development**. Except for day_started and day_completed, each event below includes `player_level` (Integer), the saved level at the time of the action. Parameters below are additional. Names are case-sensitive. Send only with consent.
 
 | Event | Additional parameters | Trigger | Question |
 | --- | --- | --- | --- |
-| game_started | None | Online bootstrap after loading progress | At which level do players enter? |
+| game_started | session_id (String) | Online bootstrap after loading progress | At which level do players enter? |
 | config_assigned | assignmentId (String), coins_per_level (Integer) | Fresh Remote Config response with a nonempty assignment ID | Which reward was served for this assignment? |
-| day_started | None | DayManager starts the timer | How many players enter gameplay? |
-| day_completed | None | Day timer expires once | How many players stay until the end? |
+| day_started | day_number (Integer) | DayManager starts the timer | How many players enter gameplay? |
+| day_completed | day_number (Integer), success (Boolean), duration_seconds (Float) | Day timer expires once. Success means the timer completed | How many players stay until the end? |
 | daily_reward_claimed | reward_amount (Integer) | End-of-day coins credited automatically | How often does the end-of-day award reach the balance? |
 | level_reward_claimed | reward_amount (Integer) | Level reward credited after the duplicate guard | Which level rewards are actually paid? |
 | level_up | None | New level saved | Which levels do players reach? |

@@ -67,7 +67,7 @@ public class Bootstrap : MonoBehaviour
 
             Services.Save = cloudSave;
 
-            Services.Analytics.Track("game_started", Services.Save.GetInt("Level", 1));
+            Services.Analytics.RecordGameStarted(Services.Save.GetInt("Level", 1), System.Guid.NewGuid().ToString("N"));
             // Fetch remote economy settings
             await RemoteConfigManager.FetchAsync(economyConfig);
         }
