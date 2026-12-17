@@ -1,19 +1,23 @@
+
 using UnityEngine;
-using Unity.Services.Analytics;
 
 public class LevelAnalytics : MonoBehaviour
 {
+    private IAnalyticsService analytics;
+
+    private void Awake()
+    {
+        analytics = new UnityAnalyticsService();
+    }
+
     public void CompleteLevel()
     {
-        AnalyticsService.Instance.RecordEvent(
-            new CustomEvent("level_completed")
-            {
-                { "level_index", 4 },
-                { "result", "won" },
-                { "time_sec", 73 }
-            }
+        analytics.RecordLevelCompleted(
+            levelIndex: 4,
+            result: "won",
+            timeSeconds: 73f
         );
 
-        AnalyticsService.Instance.RecordEvent("tutorial_completed");
+        analytics.RecordTutorialCompleted();
     }
 }
