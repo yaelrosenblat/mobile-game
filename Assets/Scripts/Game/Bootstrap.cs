@@ -64,7 +64,7 @@ public class Bootstrap : MonoBehaviour
     private bool syncing;
 
 
-    
+
     private async void Update()
     {
         if (syncing || Ugs.Busy || Time.unscaledTime < nextSync)
@@ -91,4 +91,44 @@ public class Bootstrap : MonoBehaviour
             syncing = false;
         }
     }
+
+
+
+    private void OnApplicationPause(bool paused)
+    {
+        if (paused)
+        {
+            SaveProgress("Application paused");
+        }
+    }
+
+    private void OnApplicationFocus(bool hasFocus)
+    {
+        if (!hasFocus)
+        {
+            SaveProgress("Application lost focus");
+        }
+    }
+
+    private void OnApplicationQuit()
+    {
+        SaveProgress("Application quitting");
+    }
+
+    private void SaveProgress(string reason)
+    {
+        // Save local progress immediately.
+        PlayerPrefs.Save();
+
+        Debug.Log("Progress saved: " + reason);
+
+        // Also attempt to synchronize with Cloud Save.
+        var cloudSave = Services.Save as CloudSaveGameService;
+
+        if (cloudSave != null && cloudSave.CloudReady)
+        {
+            _ = cloudSave.FlushAsync();
+        }
+    }
+
 }
