@@ -17,6 +17,7 @@ public class Bootstrap : MonoBehaviour
         // Initialize local saving and settings
         Services.Save = new PlayerPrefsSaveService();
         Services.Settings = new PlayerPrefsSettingsService();
+        Services.Haptics = new AndroidHapticsService();
 
         if (economyConfig == null)
         {
