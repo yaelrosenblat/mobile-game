@@ -1,6 +1,6 @@
 
 using UnityEngine;
-
+using TMPro;
 public class DayManager : MonoBehaviour
 {
     [Header("Day Settings")]
@@ -15,6 +15,9 @@ public class DayManager : MonoBehaviour
     private CustomerMovement customerMovement;
     private CustomerSpawner customerSpawner;
     private CoinCounter coinCounter;
+    public TextMeshProUGUI timerText;
+
+    private ScreenFlow screenFlow;
 
     public bool dayEnded;
 
@@ -32,22 +35,35 @@ public class DayManager : MonoBehaviour
             endOfDayPanel.SetActive(false);
 
         Services.Analytics?.RecordDayStarted(dayNumber);
+        screenFlow = FindAnyObjectByType<ScreenFlow>();
+
     }
+
 
     private void Update()
     {
         if (dayEnded)
             return;
 
-        // Uses game time, not wall-clock time.
-        // Stops counting while Time.timeScale is zero.
+        // Count only game time.
         dayElapsed += Time.deltaTime;
 
+        // Calculate remaining time.
+        float timeLeft = Mathf.Max(0f, dayDuration - dayElapsed);
+
+        // Update the visible countdown.
+        if (timerText != null)
+        {
+            timerText.text = $"{timeLeft:0}";
+        }
+
+        // End the day when time runs out.
         if (dayElapsed >= dayDuration)
         {
             EndDay();
         }
     }
+
 
     private void OnApplicationPause(bool paused)
     {
@@ -101,6 +117,26 @@ public class DayManager : MonoBehaviour
 
         Time.timeScale = 1f;
     }
+
+    public void PauseGame()
+    {
+        if (dayEnded)
+            return;
+
+        if (pausePanel != null)
+            screenFlow.TogglePopup();
+
+
+        Time.timeScale = 0f;
+    }
+
+    // public void ResumeGame()
+    // {
+    //     if (pausePanel != null)
+    //         pausePanel.SetActive(false);
+
+    //     Time.timeScale = 1f;
+    // }
 
     private void EndDay()
     {
