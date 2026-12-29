@@ -4,7 +4,7 @@ using UnityEngine.SceneManagement;
 public class ScreenFlow : MonoBehaviour
 {
 
-    [SerializeField] private GameObject upgradeShopPopup;
+    [SerializeField] private GameObject _popUp;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     public void LoadScene(string sceneName)
@@ -12,15 +12,15 @@ public class ScreenFlow : MonoBehaviour
         SceneManager.LoadScene(sceneName);
     }
 
-    public void ToggleUpgradeShop()
+    public void TogglePopup()
     {
-        if (upgradeShopPopup != null)
+        if (_popUp != null)
         {
-            upgradeShopPopup.SetActive(!upgradeShopPopup.activeSelf);
+            _popUp.SetActive(!_popUp.activeSelf);
         }
         else
         {
-            Debug.LogError("Upgrade shop popup is not assigned!");
+            Debug.LogError("Popup is not assigned!");
         }
     }
 }
