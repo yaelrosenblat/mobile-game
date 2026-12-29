@@ -71,3 +71,24 @@
 **AI:** Used ChatGPT to help plan the Remote Config experiment, define the metrics, and document the decision.
 
 **Who:** Yael Rosenblat, Chen Weiss, May Solomon.
+
+
+## 2026-12-29 — Mobile reminders, notification permission, and haptics
+
+**Options:** Request notification permission at launch; request permission only after the player opts in; do not use notifications.
+
+**Chose:** Ask the player "Want a reminder?" and request Android notification permission only if the player selects "Yes". If the player selects "No", do not request permission.
+
+**Reminder rule:** When a player who opted in leaves the game, schedule one return reminder for approximately two hours later. Deliver reminders only during awake hours (08:00–20:00). If the calculated reminder time falls outside those hours, schedule it for 10:00 the following day. Cancel the scheduled reminder when the player returns to the game.
+
+**Notification text:** "Your store is waiting! Come back and play."
+
+**Frequency:** At most one pending reminder at a time. A new background session replaces the previous pending reminder.
+
+**Haptics:** Use an `IHapticsService` with an Android implementation using `VibrationEffect`. Provide vibration feedback for level rewards, daily gifts, and day completion. Allow players to disable vibration in Settings.
+
+**Why:** Permission is requested only after an explicit player choice, reminders encourage players to return without sending repeated notifications, and haptics provide feedback while allowing players to control the experience.
+
+**AI:** Used ChatGPT to help implement and document mobile notifications, permission timing, and haptic feedback.
+
+**Who:** Yael Rosenblat, Chen Weiss, May Solomon.

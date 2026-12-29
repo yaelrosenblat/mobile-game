@@ -144,6 +144,8 @@ public class DayManager : MonoBehaviour
             return;
 
         dayEnded = true;
+        if (Services.Settings.VibrationOn)
+            Services.Haptics?.Vibrate(250);
 
         Services.Analytics?.RecordDayCompleted(
             dayNumber,

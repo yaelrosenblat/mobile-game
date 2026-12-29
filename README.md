@@ -100,3 +100,37 @@ Our economy configuration includes:
 
 Economy balance check: Yes
 Economy progression check: Yes
+
+## Milestone 8 — Mobile lifecycle, reminders, and haptics
+
+### Save Progress on App Backgrounding
+The game saves local progress when the application is paused, loses focus, or quits. It also attempts to flush pending cloud-save changes when cloud services are ready.
+
+### Pause on Return
+When the player returns to an active level after leaving the app, the game displays the pause screen. The level timer uses `Time.deltaTime`, so background time does not count toward the level duration.
+
+### Return Reminders
+The game asks the player "Want a reminder?" before requesting notification permission. Permission is requested only after the player selects Yes.
+
+When an opted-in player leaves the game, one return reminder is scheduled for approximately two hours later, within the 08:00–20:00 awake-hours window. The pending reminder is cancelled when the player returns.
+
+### Haptic Feedback
+The game uses `IHapticsService` with an Android implementation using `VibrationEffect`.
+
+Vibration feedback is provided for:
+- Claiming a level reward.
+- Collecting a daily gift.
+- Completing a day.
+
+Players can enable or disable vibration in Settings. The preference is saved locally.
+
+### Documentation
+- [PERMISSIONS.md](PERMISSIONS.md) — Android permission documentation.
+- [DECISIONS.md](DECISIONS.md) — dated implementation decisions.
+
+### Demonstration Evidence
+Add the following evidence before submission:
+- A 20–30 second Android video showing progress saved after swiping the game away and reopening it.
+- A screenshot of the delivered return reminder notification.
+- Evidence of the pause screen appearing when returning to an active level.
+- Evidence of Android vibration feedback and the Settings toggle.

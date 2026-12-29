@@ -27,6 +27,8 @@ public class CoinCounter : MonoBehaviour
         Services.Save.SetInt(rewardKey, 1);
 
         Show();
+        if (Services.Settings.VibrationOn)
+            Services.Haptics?.Vibrate(100);
     }
 
     // Call this when the player collects a daily gift.
@@ -39,6 +41,8 @@ public class CoinCounter : MonoBehaviour
         Services.Save.SetInt("coins", currentCoins + reward);
 
         Show();
+        if (Services.Settings.VibrationOn)
+            Services.Haptics?.Vibrate(150);
 
         youaernedText.text = $"{reward}";
 
