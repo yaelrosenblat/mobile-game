@@ -1,23 +1,40 @@
+
 using UnityEngine;
 
 public class PlayerPrefsSettingsService : ISettingsService
 {
     private const string SoundKey = "SoundOn";
-    private const int SoundEnabled = 1;
-    private const int SoundDisabled = 0;
-    private const int DefaultSoundValue = SoundEnabled;
+    private const string VibrationKey = "VibrationOn";
+
+    private const int Enabled = 1;
+    private const int Disabled = 0;
 
     public bool SoundOn
     {
-        // the sound is enabled by default when no saved preference exists.
-        get => PlayerPrefs.GetInt(SoundKey, DefaultSoundValue) == SoundEnabled;
+        get => PlayerPrefs.GetInt(SoundKey, Enabled) == Enabled;
 
         set
         {
             PlayerPrefs.SetInt(
                 SoundKey,
-                value ? SoundEnabled : SoundDisabled
+                value ? Enabled : Disabled
             );
+
+            PlayerPrefs.Save();
+        }
+    }
+
+    public bool VibrationOn
+    {
+        get => PlayerPrefs.GetInt(VibrationKey, Enabled) == Enabled;
+
+        set
+        {
+            PlayerPrefs.SetInt(
+                VibrationKey,
+                value ? Enabled : Disabled
+            );
+
             PlayerPrefs.Save();
         }
     }

@@ -5,6 +5,7 @@ using UnityEngine;
 public class CoinCounter : MonoBehaviour
 {
     [SerializeField] private TMP_Text label;
+    [SerializeField] private TMP_Text youaernedText;
 
     private void Start()
     {
@@ -26,22 +27,54 @@ public class CoinCounter : MonoBehaviour
         Services.Save.SetInt(rewardKey, 1);
 
         Show();
+        if (Services.Settings.VibrationOn)
+            Services.Haptics?.Vibrate(100);
     }
 
     // Call this when the player collects a daily gift.
     public void AddDailyGift()
     {
-        int reward = Services.Config.Economy.dailyGift;
+        const int reward = 10;
+
         int currentCoins = Services.Save.GetInt("coins", 0);
 
         Services.Save.SetInt("coins", currentCoins + reward);
-        Show();
-    }
 
+        Show();
+        if (Services.Settings.VibrationOn)
+            Services.Haptics?.Vibrate(150);
+
+        youaernedText.text = $"{reward}";
+
+        Debug.Log("Daily reward: 10 coins!");
+    }
     public void Show()
     {
         if (label != null)
             label.text = Services.Save.GetInt("coins", 0).ToString();
     }
-    
+
+
+
+    // Call this only after the player earns an ad reward.
+    public void AddAdReward()
+    {
+        const int reward = 10;
+
+        int currentCoins = Services.Save.GetInt("coins", 0);
+
+        Services.Save.SetInt("coins", currentCoins + reward);
+
+        Show();
+
+        if (Services.Settings.VibrationOn)
+            Services.Haptics?.Vibrate(150);
+
+        if (youaernedText != null)
+            youaernedText.text = $"{reward}";
+
+        Debug.Log("Rewarded ad: 10 coins earned!");
+    }
+
+
 }
