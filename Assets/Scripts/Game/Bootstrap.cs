@@ -19,6 +19,13 @@ public class Bootstrap : MonoBehaviour
         Services.Settings = new PlayerPrefsSettingsService();
         Services.Haptics = new AndroidHapticsService();
 
+        #if UNITY_ANDROID && !UNITY_EDITOR
+            Services.Ads = new AdMobAdsService();
+        #else
+            Services.Ads = new DummyAdsService();
+        #endif
+
+
         if (economyConfig == null)
         {
             Debug.LogError("EconomyConfig is missing in Bootstrap!");
