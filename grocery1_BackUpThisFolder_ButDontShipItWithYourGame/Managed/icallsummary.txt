@@ -340,6 +340,7 @@ UnityEngine.Application::get_runInBackground
 UnityEngine.Application::get_unityVersionMaj
 UnityEngine.Application::get_unityVersionVer
 UnityEngine.Application::OpenURL_Injected
+UnityEngine.Application::SetLogCallbackDefined
 UnityEngine.Application::get_absoluteURL_Injected
 UnityEngine.Application::get_buildGUID_Injected
 UnityEngine.Application::get_cloudProjectId_Injected
@@ -353,6 +354,7 @@ UnityEngine.Application::get_version_Injected
 UnityEngine.Application::set_targetFrameRate
 UnityEngine.Application::get_installMode
 UnityEngine.Application::get_sandboxType
+UnityEngine.Application::get_internetReachability
 UnityEngine.Application::get_platform
 UnityEngine.Application::get_systemLanguage
 UnityEngine.AssetBundle::LoadAsset_Internal_Injected
@@ -1118,6 +1120,7 @@ UnityEngine.Object::set_hideFlags_Injected
 UnityEngine.Object::get_hideFlags_Injected
 UnityEngine.Object::FindObjectFromInstanceIDThreadSafe_Injected
 UnityEngine.Object::FindObjectsByType
+UnityEngine.Object::FindObjectsOfType
 UnityEngine.ObjectDispatcher::CreateDispatchSystemHandle
 UnityEngine.ObjectDispatcher::DestroyDispatchSystemHandle
 UnityEngine.ObjectDispatcher::DispatchTransformDataChangesAndClear

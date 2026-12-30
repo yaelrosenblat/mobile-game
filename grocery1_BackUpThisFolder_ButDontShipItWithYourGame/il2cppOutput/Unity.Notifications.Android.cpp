@@ -2048,7 +2048,7 @@ IL2CPP_EXTERN_C void BigPictureStyle_t06EB848EE24FCB075EC4C8C1583A16CA1F454948_m
 	il2cpp_codegen_marshal_free_bstring(marshaled.___U3CSummaryTextU3Ek__BackingField);
 	marshaled.___U3CSummaryTextU3Ek__BackingField = NULL;
 }
-// Method Definition Index: 93781
+// Method Definition Index: 95622
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* BigPictureStyle_get_LargeIcon_mC729BAC357D87E97DCEB7D94EDF2D278DCF7DDD8 (BigPictureStyle_t06EB848EE24FCB075EC4C8C1583A16CA1F454948* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2057,7 +2057,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* BigPictureStyle_get_LargeIcon_mC729
 		return L_0;
 	}
 }
-// Method Definition Index: 93782
+// Method Definition Index: 95623
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BigPictureStyle_set_LargeIcon_m650AA29718800E5C1C7821E1C854007F6FFA4109 (BigPictureStyle_t06EB848EE24FCB075EC4C8C1583A16CA1F454948* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2068,7 +2068,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BigPictureStyle_set_LargeIcon_m650AA2971
 		return;
 	}
 }
-// Method Definition Index: 93783
+// Method Definition Index: 95624
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* BigPictureStyle_get_Picture_m59EC59DA2961DADF78FBC3307782DF06FF2951AE (BigPictureStyle_t06EB848EE24FCB075EC4C8C1583A16CA1F454948* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2077,7 +2077,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* BigPictureStyle_get_Picture_m59EC59
 		return L_0;
 	}
 }
-// Method Definition Index: 93784
+// Method Definition Index: 95625
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BigPictureStyle_set_Picture_m41C910CF0EB6CAD5E4D267FA924253450D046FDD (BigPictureStyle_t06EB848EE24FCB075EC4C8C1583A16CA1F454948* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2088,7 +2088,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BigPictureStyle_set_Picture_m41C910CF0EB
 		return;
 	}
 }
-// Method Definition Index: 93785
+// Method Definition Index: 95626
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* BigPictureStyle_get_ContentTitle_mAE5754726702E341B80A853C2C4CC9BC5E9C25DD (BigPictureStyle_t06EB848EE24FCB075EC4C8C1583A16CA1F454948* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2097,7 +2097,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* BigPictureStyle_get_ContentTitle_mA
 		return L_0;
 	}
 }
-// Method Definition Index: 93786
+// Method Definition Index: 95627
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BigPictureStyle_set_ContentTitle_mC20D870851C6B6D368B45FF04BC21FF09CE5DFCC (BigPictureStyle_t06EB848EE24FCB075EC4C8C1583A16CA1F454948* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2108,7 +2108,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BigPictureStyle_set_ContentTitle_mC20D87
 		return;
 	}
 }
-// Method Definition Index: 93787
+// Method Definition Index: 95628
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* BigPictureStyle_get_ContentDescription_mBEAA3D2B164595489E1BDCEFDF982DE744E08BFC (BigPictureStyle_t06EB848EE24FCB075EC4C8C1583A16CA1F454948* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2117,7 +2117,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* BigPictureStyle_get_ContentDescript
 		return L_0;
 	}
 }
-// Method Definition Index: 93788
+// Method Definition Index: 95629
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BigPictureStyle_set_ContentDescription_m666A2D473FF1DB56A4FDCB0A07DE7421ED5B433A (BigPictureStyle_t06EB848EE24FCB075EC4C8C1583A16CA1F454948* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2128,7 +2128,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BigPictureStyle_set_ContentDescription_m
 		return;
 	}
 }
-// Method Definition Index: 93789
+// Method Definition Index: 95630
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* BigPictureStyle_get_SummaryText_m36211809087DF0568013AE51CABE1B8D2A4380B0 (BigPictureStyle_t06EB848EE24FCB075EC4C8C1583A16CA1F454948* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2137,7 +2137,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* BigPictureStyle_get_SummaryText_m36
 		return L_0;
 	}
 }
-// Method Definition Index: 93790
+// Method Definition Index: 95631
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BigPictureStyle_set_SummaryText_m9C4A2C8EACB08930CD64D58D0E24126D4BFF3191 (BigPictureStyle_t06EB848EE24FCB075EC4C8C1583A16CA1F454948* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2148,7 +2148,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BigPictureStyle_set_SummaryText_m9C4A2C8
 		return;
 	}
 }
-// Method Definition Index: 93791
+// Method Definition Index: 95632
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BigPictureStyle_get_ShowWhenCollapsed_mF1AF5AD199FF5EBBEACB8EA4D6AFBA894BDB671C (BigPictureStyle_t06EB848EE24FCB075EC4C8C1583A16CA1F454948* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2157,7 +2157,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BigPictureStyle_get_ShowWhenCollapsed_mF
 		return L_0;
 	}
 }
-// Method Definition Index: 93792
+// Method Definition Index: 95633
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BigPictureStyle_set_ShowWhenCollapsed_m98CE8B7C9AC730D46E7F207877EC576928F41F6D (BigPictureStyle_t06EB848EE24FCB075EC4C8C1583A16CA1F454948* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2225,7 +2225,7 @@ IL2CPP_EXTERN_C void AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E
 IL2CPP_EXTERN_C void AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18_marshal_com_cleanup(AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 93793
+// Method Definition Index: 95634
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidNotification_get_Title_m46212F8E4679C44AB95B99590BBB348A18DD3731 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2234,7 +2234,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidNotification_get_Title_m4621
 		return L_0;
 	}
 }
-// Method Definition Index: 93794
+// Method Definition Index: 95635
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_Title_m35F0E43355F04357F2D9331A11704214DAB7A613 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2245,7 +2245,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_Title_m35F0E4335
 		return;
 	}
 }
-// Method Definition Index: 93795
+// Method Definition Index: 95636
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidNotification_get_Text_m141540044DCE8803E1AE7923C40AAFC9C43FC970 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2254,7 +2254,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidNotification_get_Text_m14154
 		return L_0;
 	}
 }
-// Method Definition Index: 93796
+// Method Definition Index: 95637
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_Text_mDED33D1FDAF3BAB04DBFEB2CBD805A2BE91F4AE8 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2265,7 +2265,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_Text_mDED33D1FDA
 		return;
 	}
 }
-// Method Definition Index: 93797
+// Method Definition Index: 95638
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidNotification_get_SmallIcon_m77174654228487FB24F21C67332E9FD2D61AF205 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2274,7 +2274,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidNotification_get_SmallIcon_m
 		return L_0;
 	}
 }
-// Method Definition Index: 93798
+// Method Definition Index: 95639
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_SmallIcon_mA6AFEAD07BB549DF80E16532BB43301505E58083 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2285,7 +2285,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_SmallIcon_mA6AFE
 		return;
 	}
 }
-// Method Definition Index: 93799
+// Method Definition Index: 95640
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D AndroidNotification_get_FireTime_m0AF733556F5435FEEDEF6970FB4E0DB3A58077D5 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2294,7 +2294,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA
 		return L_0;
 	}
 }
-// Method Definition Index: 93800
+// Method Definition Index: 95641
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_FireTime_mF3EF2E73DDC86E2A3C385005F6678DBDFF6BE340 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2304,7 +2304,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_FireTime_mF3EF2E
 		return;
 	}
 }
-// Method Definition Index: 93801
+// Method Definition Index: 95642
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_tE151CE1F6892804B41C4004C95CB57020ABB3272 AndroidNotification_get_RepeatInterval_mCB832F7E47A9B74CBE097C902CF0DD9A1F26595D (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2316,7 +2316,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_tE151CE1F6892804B41C4004C95CB57020
 		return L_1;
 	}
 }
-// Method Definition Index: 93802
+// Method Definition Index: 95643
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_RepeatInterval_mB1EA9612E566345CD14179C23212261954772C53 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, Nullable_1_tE151CE1F6892804B41C4004C95CB57020ABB3272 ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2358,7 +2358,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 93803
+// Method Definition Index: 95644
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidNotification_get_LargeIcon_mF1632ADD12CBED7A6D19A1A02B22B4FD188A9533 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2367,7 +2367,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidNotification_get_LargeIcon_m
 		return L_0;
 	}
 }
-// Method Definition Index: 93804
+// Method Definition Index: 95645
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_LargeIcon_m5E693366C2066AD15EA7B4E451E08491CD81C2EB (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2378,7 +2378,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_LargeIcon_m5E693
 		return;
 	}
 }
-// Method Definition Index: 93805
+// Method Definition Index: 95646
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidNotification_get_Style_m7E45A5EB908132293BB95A1E7509B09CAF792882 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2387,7 +2387,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidNotification_get_Style_m7E45A5
 		return L_0;
 	}
 }
-// Method Definition Index: 93806
+// Method Definition Index: 95647
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_Style_m02F110048F9A62594E118CBBD10BF06C0F072BB7 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2397,7 +2397,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_Style_m02F110048
 		return;
 	}
 }
-// Method Definition Index: 93807
+// Method Definition Index: 95648
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_tEE83D90B507D40B6C58B5EEF5B9D44D377B44F11 AndroidNotification_get_Color_m2824AA847E3044429A0685DCDA2D3C205813AFC9 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2409,7 +2409,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_tEE83D90B507D40B6C58B5EEF5B9D44D37
 		return L_1;
 	}
 }
-// Method Definition Index: 93808
+// Method Definition Index: 95649
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_Color_m669C997D78F1E2C13E9D283D81D11B034784E5F0 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, Nullable_1_tEE83D90B507D40B6C58B5EEF5B9D44D377B44F11 ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2451,7 +2451,7 @@ IL_002c:
 		return;
 	}
 }
-// Method Definition Index: 93809
+// Method Definition Index: 95650
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidNotification_get_Number_m03B14CBBA8BC94C2039834EC39644C92C39D04B7 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2460,7 +2460,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidNotification_get_Number_m03B14
 		return L_0;
 	}
 }
-// Method Definition Index: 93810
+// Method Definition Index: 95651
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_Number_m15509D86A8A70CA85B834A31B42909D9386CD369 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2470,7 +2470,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_Number_m15509D86
 		return;
 	}
 }
-// Method Definition Index: 93811
+// Method Definition Index: 95652
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidNotification_get_ShouldAutoCancel_m4F131946B79B3454C37F86FC405A619D6D6F821A (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2479,7 +2479,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidNotification_get_ShouldAutoCancel
 		return L_0;
 	}
 }
-// Method Definition Index: 93812
+// Method Definition Index: 95653
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_ShouldAutoCancel_m3A7F5E5A2354D3CFEEB7F604904D5F43BBE41946 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2489,7 +2489,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_ShouldAutoCancel
 		return;
 	}
 }
-// Method Definition Index: 93813
+// Method Definition Index: 95654
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidNotification_get_UsesStopwatch_m78EB97ECEB853B17EB048B8E6494B00EDFAE8C37 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2498,7 +2498,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidNotification_get_UsesStopwatch_m7
 		return L_0;
 	}
 }
-// Method Definition Index: 93814
+// Method Definition Index: 95655
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_UsesStopwatch_mAD2AD8F67537B80B1D9659284880AF50F3FB747C (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2508,7 +2508,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_UsesStopwatch_mA
 		return;
 	}
 }
-// Method Definition Index: 93815
+// Method Definition Index: 95656
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidNotification_get_Group_mE15A7461C61CA2056EDE3E69F3C67494CAC6289E (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2517,7 +2517,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidNotification_get_Group_mE15A
 		return L_0;
 	}
 }
-// Method Definition Index: 93816
+// Method Definition Index: 95657
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_Group_mB9237D790F810E60D4C96AAE16CC4DE694EB3093 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2528,7 +2528,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_Group_mB9237D790
 		return;
 	}
 }
-// Method Definition Index: 93817
+// Method Definition Index: 95658
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidNotification_get_GroupSummary_m74B1DC2FB5B4C567BDF4749B6A8D9465ADC12A9C (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2537,7 +2537,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidNotification_get_GroupSummary_m74
 		return L_0;
 	}
 }
-// Method Definition Index: 93818
+// Method Definition Index: 95659
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_GroupSummary_mDE9377022547D20BE6ADEECA56A1A6D5E62AE371 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2547,7 +2547,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_GroupSummary_mDE
 		return;
 	}
 }
-// Method Definition Index: 93819
+// Method Definition Index: 95660
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidNotification_get_GroupAlertBehaviour_m1888DF8835E96E8557F1A6F09C78F1E58B35DE9F (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2556,7 +2556,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidNotification_get_GroupAlertBeh
 		return L_0;
 	}
 }
-// Method Definition Index: 93820
+// Method Definition Index: 95661
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_GroupAlertBehaviour_mB3D0C8B3446F9AF3F866AE0AA34C0BA75513B2A8 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2566,7 +2566,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_GroupAlertBehavi
 		return;
 	}
 }
-// Method Definition Index: 93821
+// Method Definition Index: 95662
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidNotification_get_SortKey_mD49CA6B1F49B743D066BB5AE3678D59C1F8282F3 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2575,7 +2575,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidNotification_get_SortKey_mD4
 		return L_0;
 	}
 }
-// Method Definition Index: 93822
+// Method Definition Index: 95663
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_SortKey_m2A97F9DA6AD77DE804BE4EA57319CA6382DF396F (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2586,7 +2586,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_SortKey_m2A97F9D
 		return;
 	}
 }
-// Method Definition Index: 93823
+// Method Definition Index: 95664
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidNotification_get_IntentData_mDACD0A1A05BF9C10E52C533F5F8887ADD862BCE3 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2595,7 +2595,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidNotification_get_IntentData_
 		return L_0;
 	}
 }
-// Method Definition Index: 93824
+// Method Definition Index: 95665
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_IntentData_m365B7A0B3DF0856F2731EFE61CB91291BAAFEE07 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2606,7 +2606,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_IntentData_m365B
 		return;
 	}
 }
-// Method Definition Index: 93825
+// Method Definition Index: 95666
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidNotification_get_ShowTimestamp_m9A2D1625C823BC25184648E202ACBB57601DC007 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2615,7 +2615,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidNotification_get_ShowTimestamp_m9
 		return L_0;
 	}
 }
-// Method Definition Index: 93826
+// Method Definition Index: 95667
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_ShowTimestamp_m3F84DEBD26C1A233AE9FF0D84B4C1F01DBB75CF4 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2625,7 +2625,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_ShowTimestamp_m3
 		return;
 	}
 }
-// Method Definition Index: 93827
+// Method Definition Index: 95668
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D AndroidNotification_get_CustomTimestamp_mEFC143569732A9E663FD726C6722E69B0E234547 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2634,7 +2634,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA
 		return L_0;
 	}
 }
-// Method Definition Index: 93828
+// Method Definition Index: 95669
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_CustomTimestamp_mD1E970E5B7764CE2F88220F0B85B9F58651883FB (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2645,7 +2645,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_CustomTimestamp_
 		return;
 	}
 }
-// Method Definition Index: 93829
+// Method Definition Index: 95670
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidNotification_get_ShowInForeground_m085590CD42558EE6F448E4CDE595232A82A7AECD (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2654,7 +2654,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidNotification_get_ShowInForeground
 		return (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 93830
+// Method Definition Index: 95671
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_ShowInForeground_m71F7080AA848A067108E6E59D5028BD28EEBF5C9 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2664,7 +2664,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_ShowInForeground
 		return;
 	}
 }
-// Method Definition Index: 93831
+// Method Definition Index: 95672
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t205AC5F81B295644EF141E6849012ECD7E78282F AndroidNotification_get_BigPicture_m176D97D4176E0066F8305DA751B4B9D9B0B9F536 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2673,7 +2673,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t205AC5F81B295644EF141E6849012ECD7
 		return L_0;
 	}
 }
-// Method Definition Index: 93832
+// Method Definition Index: 95673
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_BigPicture_mEC33B3C89C44985CD8BF638EFEFD987241AA3349 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, Nullable_1_t205AC5F81B295644EF141E6849012ECD7E78282F ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2741,7 +2741,7 @@ IL_0041:
 		return;
 	}
 }
-// Method Definition Index: 93833
+// Method Definition Index: 95674
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidNotification_get_ShowCustomTimestamp_mFD163DDA1AA335F2AB280AE5D37EA1EA19096DBC (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2750,7 +2750,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidNotification_get_ShowCustomTimest
 		return L_0;
 	}
 }
-// Method Definition Index: 93834
+// Method Definition Index: 95675
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_ShowCustomTimestamp_mEE51AFA13475644D5D23BEAB723EE934D7DC9A8E (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2760,7 +2760,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification_set_ShowCustomTimest
 		return;
 	}
 }
-// Method Definition Index: 93835
+// Method Definition Index: 95676
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification__ctor_m18FDD732AA72F4C581F2677B6D446822B78AD170 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, String_t* ___0_title, String_t* ___1_text, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___2_fireTime, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2807,7 +2807,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification__ctor_m18FDD732AA72F
 		return;
 	}
 }
-// Method Definition Index: 93836
+// Method Definition Index: 95677
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification__ctor_m87B49F2A8A6199ECBCCEE54E7D82C670B5CE89A6 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, String_t* ___0_title, String_t* ___1_text, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___2_fireTime, TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A ___3_repeatInterval, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2824,7 +2824,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification__ctor_m87B49F2A8A619
 		return;
 	}
 }
-// Method Definition Index: 93837
+// Method Definition Index: 95678
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification__ctor_mFB35CBDA0AE001C4C5EA449304D14FDA2E7CD0A3 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, String_t* ___0_title, String_t* ___1_text, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___2_fireTime, TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A ___3_repeatInterval, String_t* ___4_smallIcon, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2847,7 +2847,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotification__ctor_mFB35CBDA0AE00
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 93838
+// Method Definition Index: 95679
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationCallback__ctor_m48B6FEB30BE7B1DD1981F178B417486ADE9E709A (NotificationCallback_t0467C5609E329D283C32629AAB1CDB1FD1BC1CF7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2865,7 +2865,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationCallback__ctor_m48B6FEB30BE7
 		return;
 	}
 }
-// Method Definition Index: 93839
+// Method Definition Index: 95680
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* NotificationCallback_Invoke_m2D75D150F5CE4EF4AF2DC2A810A50920DDA15C67 (NotificationCallback_t0467C5609E329D283C32629AAB1CDB1FD1BC1CF7* __this, String_t* ___0_methodName, AndroidJavaObjectU5BU5D_tBCEB142050F282B940177011644246618E002001* ___1_args, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2919,7 +2919,7 @@ IL_0022:
 		return L_10;
 	}
 }
-// Method Definition Index: 93840
+// Method Definition Index: 95681
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationCallback_onSentNotification_m48606F004B51A51DAFD8700939BDDA33C7DDCF5F (NotificationCallback_t0467C5609E329D283C32629AAB1CDB1FD1BC1CF7* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_notification, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2998,7 +2998,7 @@ IL2CPP_EXTERN_C void NotificationManagerJni_t1F9428BF0AD0E63A1650F9E32A470918D86
 IL2CPP_EXTERN_C void NotificationManagerJni_t1F9428BF0AD0E63A1650F9E32A470918D864A5C1_marshal_com_cleanup(NotificationManagerJni_t1F9428BF0AD0E63A1650F9E32A470918D864A5C1_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 93841
+// Method Definition Index: 95682
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationManagerJni__ctor_m6F37E4CF31D26173F6772F40D1ACBFEE5AF4B589 (NotificationManagerJni_t1F9428BF0AD0E63A1650F9E32A470918D864A5C1* __this, AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* ___0_clazz, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___1_obj, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3139,7 +3139,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationManagerJni__ctor_m6F37E4CF31
 		return;
 	}
 }
-// Method Definition Index: 93842
+// Method Definition Index: 95683
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationManagerJni_CollectMethods_m4D6DB433A2518E1A2F9462A2386368D4CE76546F (NotificationManagerJni_t1F9428BF0AD0E63A1650F9E32A470918D864A5C1* __this, AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* ___0_clazz, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3211,7 +3211,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationManagerJni_CollectMethods_m4
 		return;
 	}
 }
-// Method Definition Index: 93843
+// Method Definition Index: 95684
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* NotificationManagerJni_GetNotificationFromIntent_m3FFECDFB9B4A70DA67A4687956D966C23471C390 (NotificationManagerJni_t1F9428BF0AD0E63A1650F9E32A470918D864A5C1* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_intent, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3237,7 +3237,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObject_t8FFB930F335C1178405B82AC2B
 		return L_5;
 	}
 }
-// Method Definition Index: 93844
+// Method Definition Index: 95685
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationManagerJni_SetNotificationIcon_mCD357B0BDB4DE6ED997A4AD21364B5397D4D21B0 (NotificationManagerJni_t1F9428BF0AD0E63A1650F9E32A470918D864A5C1* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_builder, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___1_keyName, String_t* ___2_icon, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3271,7 +3271,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationManagerJni_SetNotificationIc
 		return;
 	}
 }
-// Method Definition Index: 93845
+// Method Definition Index: 95686
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationManagerJni_SetNotificationColor_m46890EB3305AE50A0EEA368230606E74420231EE (NotificationManagerJni_t1F9428BF0AD0E63A1650F9E32A470918D864A5C1* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_builder, int32_t ___1_color, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3302,7 +3302,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationManagerJni_SetNotificationCo
 		return;
 	}
 }
-// Method Definition Index: 93846
+// Method Definition Index: 95687
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_tEE83D90B507D40B6C58B5EEF5B9D44D377B44F11 NotificationManagerJni_GetNotificationColor_m6C7506EFFFCE6C1A77ABF9C6005F23E00D760892 (NotificationManagerJni_t1F9428BF0AD0E63A1650F9E32A470918D864A5C1* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_notification, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3406,7 +3406,7 @@ IL_0050:
 		return L_15;
 	}
 }
-// Method Definition Index: 93847
+// Method Definition Index: 95688
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationManagerJni_SetNotificationUsesChronometer_m5607FA11EADB01DC42A3B675228E01F1317F43DA (NotificationManagerJni_t1F9428BF0AD0E63A1650F9E32A470918D864A5C1* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_builder, bool ___1_usesStopwatch, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3437,7 +3437,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationManagerJni_SetNotificationUs
 		return;
 	}
 }
-// Method Definition Index: 93848
+// Method Definition Index: 95689
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationManagerJni_SetNotificationGroupAlertBehavior_m6BFC5627DBDB10AEB0AC32DB5B1AA85D0E7FD08D (NotificationManagerJni_t1F9428BF0AD0E63A1650F9E32A470918D864A5C1* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_builder, int32_t ___1_groupAlertBehaviour, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3468,7 +3468,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationManagerJni_SetNotificationGr
 		return;
 	}
 }
-// Method Definition Index: 93849
+// Method Definition Index: 95690
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NotificationManagerJni_GetNotificationGroupAlertBehavior_m63669F0CF71CD90554697607A0E02623F4DB7D89 (NotificationManagerJni_t1F9428BF0AD0E63A1650F9E32A470918D864A5C1* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_notification, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3494,7 +3494,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NotificationManagerJni_GetNotificatio
 		return L_5;
 	}
 }
-// Method Definition Index: 93850
+// Method Definition Index: 95691
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NotificationManagerJni_GetNotificationChannelId_mD3940568F0AA0432330365A436527C7CC73628B8 (NotificationManagerJni_t1F9428BF0AD0E63A1650F9E32A470918D864A5C1* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_notification, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3520,7 +3520,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NotificationManagerJni_GetNotificat
 		return L_5;
 	}
 }
-// Method Definition Index: 93851
+// Method Definition Index: 95692
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationManagerJni_RegisterNotificationChannelGroup_mFC0074FF7F7C5AF1E094046C9B8178C83E7920E9 (NotificationManagerJni_t1F9428BF0AD0E63A1650F9E32A470918D864A5C1* __this, AndroidNotificationChannelGroup_t904D4285E12D251C03829137D6E36B673A71FA5B ___0_group, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3557,7 +3557,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationManagerJni_RegisterNotificat
 		return;
 	}
 }
-// Method Definition Index: 93852
+// Method Definition Index: 95693
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationManagerJni_RegisterNotificationChannel_m2287717194672598268CF5FEFFEC0FAB88302EFB (NotificationManagerJni_t1F9428BF0AD0E63A1650F9E32A470918D864A5C1* __this, AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC ___0_channel, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3654,7 +3654,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationManagerJni_RegisterNotificat
 		return;
 	}
 }
-// Method Definition Index: 93853
+// Method Definition Index: 95694
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObjectU5BU5D_tBCEB142050F282B940177011644246618E002001* NotificationManagerJni_GetNotificationChannels_mC61037390A373A8399FC851B35EEE9C27B35000F (NotificationManagerJni_t1F9428BF0AD0E63A1650F9E32A470918D864A5C1* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3676,7 +3676,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObjectU5BU5D_tBCEB142050F282B94017
 		return L_2;
 	}
 }
-// Method Definition Index: 93854
+// Method Definition Index: 95695
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationManagerJni_DeleteNotificationChannelGroup_m247A40916A01702FF01C00C81B372B606C0D8D14 (NotificationManagerJni_t1F9428BF0AD0E63A1650F9E32A470918D864A5C1* __this, String_t* ___0_id, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3700,7 +3700,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationManagerJni_DeleteNotificatio
 		return;
 	}
 }
-// Method Definition Index: 93855
+// Method Definition Index: 95696
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationManagerJni_DeleteNotificationChannel_m7FDC2B1E83A82BD228A1B6CAF889978F92176092 (NotificationManagerJni_t1F9428BF0AD0E63A1650F9E32A470918D864A5C1* __this, String_t* ___0_channelId, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3724,7 +3724,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationManagerJni_DeleteNotificatio
 		return;
 	}
 }
-// Method Definition Index: 93856
+// Method Definition Index: 95697
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NotificationManagerJni_ScheduleNotification_mB13633DB9B5CF0BF86CAB28BD775BF5D6015C927 (NotificationManagerJni_t1F9428BF0AD0E63A1650F9E32A470918D864A5C1* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_notificationBuilder, bool ___1_customized, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3757,7 +3757,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NotificationManagerJni_ScheduleNotifi
 		return L_9;
 	}
 }
-// Method Definition Index: 93857
+// Method Definition Index: 95698
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NotificationManagerJni_CheckIfPendingNotificationIsRegistered_m9D7808AFE9DA28A59A431DEB49833D7E0BA483AD (NotificationManagerJni_t1F9428BF0AD0E63A1650F9E32A470918D864A5C1* __this, int32_t ___0_id, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3785,7 +3785,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NotificationManagerJni_CheckIfPendingNot
 		return L_6;
 	}
 }
-// Method Definition Index: 93858
+// Method Definition Index: 95699
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationManagerJni_CancelPendingNotification_m1483EB580A604FF6A1E97B56FDBC5CDBADFEDC23 (NotificationManagerJni_t1F9428BF0AD0E63A1650F9E32A470918D864A5C1* __this, int32_t ___0_id, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3811,7 +3811,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationManagerJni_CancelPendingNoti
 		return;
 	}
 }
-// Method Definition Index: 93859
+// Method Definition Index: 95700
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationManagerJni_CancelDisplayedNotification_m4FF516A6AC87A0913E3C9A804F231F7DBFFFA02F (NotificationManagerJni_t1F9428BF0AD0E63A1650F9E32A470918D864A5C1* __this, int32_t ___0_id, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3837,7 +3837,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationManagerJni_CancelDisplayedNo
 		return;
 	}
 }
-// Method Definition Index: 93860
+// Method Definition Index: 95701
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationManagerJni_CancelAllPendingNotificationIntents_m8E4A41BC1F19F01F5A293FFF58B82216A785D32B (NotificationManagerJni_t1F9428BF0AD0E63A1650F9E32A470918D864A5C1* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3857,7 +3857,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationManagerJni_CancelAllPendingN
 		return;
 	}
 }
-// Method Definition Index: 93861
+// Method Definition Index: 95702
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationManagerJni_CancelAllNotifications_mF7C3812EBDCEF4EBD7148B933C4E7702424294FE (NotificationManagerJni_t1F9428BF0AD0E63A1650F9E32A470918D864A5C1* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3877,7 +3877,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationManagerJni_CancelAllNotifica
 		return;
 	}
 }
-// Method Definition Index: 93862
+// Method Definition Index: 95703
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NotificationManagerJni_CheckNotificationStatus_m2E428C909BE14A13390BB4B6C1CAF744B7DA9E40 (NotificationManagerJni_t1F9428BF0AD0E63A1650F9E32A470918D864A5C1* __this, int32_t ___0_id, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3905,7 +3905,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NotificationManagerJni_CheckNotificat
 		return L_6;
 	}
 }
-// Method Definition Index: 93863
+// Method Definition Index: 95704
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationManagerJni_ShowNotificationSettings_m48069D862A543F2734AD157699ED869674D19EFE (NotificationManagerJni_t1F9428BF0AD0E63A1650F9E32A470918D864A5C1* __this, String_t* ___0_channelId, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3929,7 +3929,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationManagerJni_ShowNotificationS
 		return;
 	}
 }
-// Method Definition Index: 93864
+// Method Definition Index: 95705
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* NotificationManagerJni_CreateNotificationBuilder_m16B298F40E0E30E8506C8159AD2AAFD00AFC9293 (NotificationManagerJni_t1F9428BF0AD0E63A1650F9E32A470918D864A5C1* __this, String_t* ___0_channelId, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3955,7 +3955,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObject_t8FFB930F335C1178405B82AC2B
 		return L_5;
 	}
 }
-// Method Definition Index: 93865
+// Method Definition Index: 95706
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationManagerJni_SetupBigPictureStyle_m2555E16769488546ABB4ED2AC8DCDDFA6C7BA370 (NotificationManagerJni_t1F9428BF0AD0E63A1650F9E32A470918D864A5C1* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_builder, BigPictureStyle_t06EB848EE24FCB075EC4C8C1583A16CA1F454948 ___1_bigPicture, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4017,7 +4017,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationManagerJni_SetupBigPictureSt
 		return;
 	}
 }
-// Method Definition Index: 93866
+// Method Definition Index: 95707
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NotificationManagerJni_CanScheduleExactAlarms_m1B964A681A076A4D9FB60E677CB288B93D643CAF (NotificationManagerJni_t1F9428BF0AD0E63A1650F9E32A470918D864A5C1* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4039,7 +4039,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NotificationManagerJni_CanScheduleExactA
 		return L_2;
 	}
 }
-// Method Definition Index: 93867
+// Method Definition Index: 95708
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NotificationManagerJni_AreNotificationsEnabled_m9AFA023ABBFD689C864019418EA6731A66C2C58A (NotificationManagerJni_t1F9428BF0AD0E63A1650F9E32A470918D864A5C1* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4119,7 +4119,7 @@ IL2CPP_EXTERN_C void NotificationJni_t5252FE73A2521DFB853BCA6E1E81318D380B5654_m
 IL2CPP_EXTERN_C void NotificationJni_t5252FE73A2521DFB853BCA6E1E81318D380B5654_marshal_com_cleanup(NotificationJni_t5252FE73A2521DFB853BCA6E1E81318D380B5654_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 93868
+// Method Definition Index: 95709
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationJni_CollectJni_m928D07CB1F88B744F74D9769C2D5C41C6D3D8CED (NotificationJni_t5252FE73A2521DFB853BCA6E1E81318D380B5654* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4187,7 +4187,7 @@ IL_002c:
 		return;
 	}
 }
-// Method Definition Index: 93869
+// Method Definition Index: 95710
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationJni_CollectConstants_m0853BC8F98965E5D001D410F923F40F0619A4529 (NotificationJni_t5252FE73A2521DFB853BCA6E1E81318D380B5654* __this, AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* ___0_clazz, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4249,7 +4249,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationJni_CollectConstants_m0853BC
 		return;
 	}
 }
-// Method Definition Index: 93870
+// Method Definition Index: 95711
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationJni_CollectMethods_m6700019E87EBC573F518A39DC9962E2953FD5A92 (NotificationJni_t5252FE73A2521DFB853BCA6E1E81318D380B5654* __this, AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* ___0_clazz, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4273,7 +4273,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationJni_CollectMethods_m6700019E
 		return;
 	}
 }
-// Method Definition Index: 93871
+// Method Definition Index: 95712
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationJni_CollectFields_mE9F7C32CE3466DD39AE4FB8275ABDFBF0999DDDB (NotificationJni_t5252FE73A2521DFB853BCA6E1E81318D380B5654* __this, AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* ___0_clazz, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4309,7 +4309,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationJni_CollectFields_mE9F7C32CE
 		return;
 	}
 }
-// Method Definition Index: 93872
+// Method Definition Index: 95713
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* NotificationJni_Extras_m07C4106952429861A98249AF07DD3881CA28FE6B (NotificationJni_t5252FE73A2521DFB853BCA6E1E81318D380B5654* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_notification, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4328,7 +4328,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObject_t8FFB930F335C1178405B82AC2B
 		return L_2;
 	}
 }
-// Method Definition Index: 93873
+// Method Definition Index: 95714
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NotificationJni_Flags_mB83386B5DD4AB41A11C764C0B57DFE8B3897F657 (NotificationJni_t5252FE73A2521DFB853BCA6E1E81318D380B5654* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_notification, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4347,7 +4347,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NotificationJni_Flags_mB83386B5DD4AB4
 		return L_2;
 	}
 }
-// Method Definition Index: 93874
+// Method Definition Index: 95715
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NotificationJni_Number_m04C1760895E6D9FE5334CADE9A79F479EBB7CE8D (NotificationJni_t5252FE73A2521DFB853BCA6E1E81318D380B5654* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_notification, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4366,7 +4366,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NotificationJni_Number_m04C1760895E6D
 		return L_2;
 	}
 }
-// Method Definition Index: 93875
+// Method Definition Index: 95716
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NotificationJni_GetGroup_mD319C77393EBCA352701EBAFFA186B26ED9D490A (NotificationJni_t5252FE73A2521DFB853BCA6E1E81318D380B5654* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_notification, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4388,7 +4388,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NotificationJni_GetGroup_mD319C7739
 		return L_3;
 	}
 }
-// Method Definition Index: 93876
+// Method Definition Index: 95717
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NotificationJni_GetSortKey_mFC8EA047FA620FCC08740F51D225A49508479624 (NotificationJni_t5252FE73A2521DFB853BCA6E1E81318D380B5654* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_notification, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4410,7 +4410,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NotificationJni_GetSortKey_mFC8EA04
 		return L_3;
 	}
 }
-// Method Definition Index: 93877
+// Method Definition Index: 95718
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t NotificationJni_When_m2B45ECE7EED2AE4943FF4F75AEF79B2DEE84F649 (NotificationJni_t5252FE73A2521DFB853BCA6E1E81318D380B5654* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_notification, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4437,7 +4437,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t NotificationJni_When_m2B45ECE7EED2AE4
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 93878
+// Method Definition Index: 95719
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationBuilderJni_CollectJni_mEF05C194053743F75C33AD923E7719705C3754A7 (NotificationBuilderJni_tC5EB229D0E08E461B60644CBBBAE3881DBDD2752* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4561,7 +4561,7 @@ IL_0114:
 		return;
 	}
 }
-// Method Definition Index: 93879
+// Method Definition Index: 95720
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* NotificationBuilderJni_GetExtras_m8084C56C82BABEF274C9C0ECF619A21C58E8221F (NotificationBuilderJni_tC5EB229D0E08E461B60644CBBBAE3881DBDD2752* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_builder, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4583,7 +4583,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObject_t8FFB930F335C1178405B82AC2B
 		return L_3;
 	}
 }
-// Method Definition Index: 93880
+// Method Definition Index: 95721
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationBuilderJni_SetContentTitle_mA401ABBCAE899ED20EA23577324E1AB00FBC34E8 (NotificationBuilderJni_tC5EB229D0E08E461B60644CBBBAE3881DBDD2752* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_builder, String_t* ___1_title, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4611,7 +4611,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationBuilderJni_SetContentTitle_m
 		return;
 	}
 }
-// Method Definition Index: 93881
+// Method Definition Index: 95722
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationBuilderJni_SetContentText_mE94B0795BEEE318A78B4359B8B71DE2D26D2A97E (NotificationBuilderJni_tC5EB229D0E08E461B60644CBBBAE3881DBDD2752* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_builder, String_t* ___1_text, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4639,7 +4639,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationBuilderJni_SetContentText_mE
 		return;
 	}
 }
-// Method Definition Index: 93882
+// Method Definition Index: 95723
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationBuilderJni_SetAutoCancel_m6FD65C78A7D3CBB4F779EB0FBC61C9EEABDB745F (NotificationBuilderJni_tC5EB229D0E08E461B60644CBBBAE3881DBDD2752* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_builder, bool ___1_shouldAutoCancel, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4669,7 +4669,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationBuilderJni_SetAutoCancel_m6F
 		return;
 	}
 }
-// Method Definition Index: 93883
+// Method Definition Index: 95724
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationBuilderJni_SetNumber_mCA83DE912A520D5F549E79CC307AEF6833F4FF08 (NotificationBuilderJni_tC5EB229D0E08E461B60644CBBBAE3881DBDD2752* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_builder, int32_t ___1_number, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4699,7 +4699,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationBuilderJni_SetNumber_mCA83DE
 		return;
 	}
 }
-// Method Definition Index: 93884
+// Method Definition Index: 95725
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationBuilderJni_SetStyle_mEFE3CABADB83A4EE211EE4A3F85888110ABC6516 (NotificationBuilderJni_tC5EB229D0E08E461B60644CBBBAE3881DBDD2752* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_builder, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___1_style, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4727,7 +4727,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationBuilderJni_SetStyle_mEFE3CAB
 		return;
 	}
 }
-// Method Definition Index: 93885
+// Method Definition Index: 95726
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationBuilderJni_SetWhen_mCB16220A4191550E8766293E9829FB433997F776 (NotificationBuilderJni_tC5EB229D0E08E461B60644CBBBAE3881DBDD2752* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_builder, int64_t ___1_timestamp, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4757,7 +4757,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationBuilderJni_SetWhen_mCB16220A
 		return;
 	}
 }
-// Method Definition Index: 93886
+// Method Definition Index: 95727
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationBuilderJni_SetGroup_mC397FA844E50E5150D0E23B2931492A32609B7A6 (NotificationBuilderJni_tC5EB229D0E08E461B60644CBBBAE3881DBDD2752* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_builder, String_t* ___1_group, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4785,7 +4785,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationBuilderJni_SetGroup_mC397FA8
 		return;
 	}
 }
-// Method Definition Index: 93887
+// Method Definition Index: 95728
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationBuilderJni_SetGroupSummary_m76D1ABB2673EDA013259A5B5831CD7E81C1CD9BB (NotificationBuilderJni_tC5EB229D0E08E461B60644CBBBAE3881DBDD2752* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_builder, bool ___1_groupSummary, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4815,7 +4815,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationBuilderJni_SetGroupSummary_m
 		return;
 	}
 }
-// Method Definition Index: 93888
+// Method Definition Index: 95729
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationBuilderJni_SetSortKey_m8C12F90DE131D6F8F946C93481C1AD3FF9842354 (NotificationBuilderJni_tC5EB229D0E08E461B60644CBBBAE3881DBDD2752* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_builder, String_t* ___1_sortKey, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4843,7 +4843,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationBuilderJni_SetSortKey_m8C12F
 		return;
 	}
 }
-// Method Definition Index: 93889
+// Method Definition Index: 95730
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationBuilderJni_SetShowWhen_m2AFC51B0F677DCC8699CBEDE4532980C2FC77085 (NotificationBuilderJni_tC5EB229D0E08E461B60644CBBBAE3881DBDD2752* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_builder, bool ___1_showTimestamp, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4881,7 +4881,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationBuilderJni_SetShowWhen_m2AFC
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 93890
+// Method Definition Index: 95731
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BundleJni_CollectJni_m0A3A53F366A67BC5E2118E63A74F87368E53E415 (BundleJni_t578C7BD49F759A34A0B1B324FD7CAB3A57CB0701* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4997,7 +4997,7 @@ IL_00e6:
 		return;
 	}
 }
-// Method Definition Index: 93891
+// Method Definition Index: 95732
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BundleJni_ContainsKey_m97F4A86715C874CC0C5E94A6B678943D3B11BC38 (BundleJni_t578C7BD49F759A34A0B1B324FD7CAB3A57CB0701* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_bundle, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___1_key, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5023,7 +5023,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BundleJni_ContainsKey_m97F4A86715C874CC0
 		return L_5;
 	}
 }
-// Method Definition Index: 93892
+// Method Definition Index: 95733
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BundleJni_GetBoolean_mBD144FE088069A2BDA68ADEC5F4AA35CBDA44A0D (BundleJni_t578C7BD49F759A34A0B1B324FD7CAB3A57CB0701* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_bundle, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___1_key, bool ___2_defaultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5056,7 +5056,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BundleJni_GetBoolean_mBD144FE088069A2BDA
 		return L_9;
 	}
 }
-// Method Definition Index: 93893
+// Method Definition Index: 95734
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BundleJni_GetBoolean_m4E8272A566160C74CB02454B7B6D6456C2BEDCCA (BundleJni_t578C7BD49F759A34A0B1B324FD7CAB3A57CB0701* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_bundle, String_t* ___1_key, bool ___2_defaultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5089,7 +5089,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BundleJni_GetBoolean_m4E8272A566160C74CB
 		return L_9;
 	}
 }
-// Method Definition Index: 93894
+// Method Definition Index: 95735
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BundleJni_GetInt_mB95B41F2EA9D979BF0895F7ACA7EEA85663BF963 (BundleJni_t578C7BD49F759A34A0B1B324FD7CAB3A57CB0701* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_bundle, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___1_key, int32_t ___2_defaultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5122,7 +5122,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BundleJni_GetInt_mB95B41F2EA9D979BF08
 		return L_9;
 	}
 }
-// Method Definition Index: 93895
+// Method Definition Index: 95736
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t BundleJni_GetLong_m7CFD473890596791A03CF1F4BB3B6924149AFD15 (BundleJni_t578C7BD49F759A34A0B1B324FD7CAB3A57CB0701* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_bundle, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___1_key, int64_t ___2_defaultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5155,7 +5155,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t BundleJni_GetLong_m7CFD473890596791A0
 		return L_9;
 	}
 }
-// Method Definition Index: 93896
+// Method Definition Index: 95737
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* BundleJni_GetString_mB958FCB77B630633828DD07732182FFC695CC47E (BundleJni_t578C7BD49F759A34A0B1B324FD7CAB3A57CB0701* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_bundle, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___1_key, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5181,7 +5181,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* BundleJni_GetString_mB958FCB77B6306
 		return L_5;
 	}
 }
-// Method Definition Index: 93897
+// Method Definition Index: 95738
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* BundleJni_GetString_m40235874C89312020D1AF2D31C6C44C2C07806F4 (BundleJni_t578C7BD49F759A34A0B1B324FD7CAB3A57CB0701* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_bundle, String_t* ___1_key, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5207,7 +5207,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* BundleJni_GetString_m40235874C89312
 		return L_5;
 	}
 }
-// Method Definition Index: 93898
+// Method Definition Index: 95739
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BundleJni_PutBoolean_mE9CD311268F40FA3463F510C4446748C8147A7B5 (BundleJni_t578C7BD49F759A34A0B1B324FD7CAB3A57CB0701* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_bundle, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___1_key, bool ___2_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5238,7 +5238,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BundleJni_PutBoolean_mE9CD311268F40FA346
 		return;
 	}
 }
-// Method Definition Index: 93899
+// Method Definition Index: 95740
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BundleJni_PutInt_mFBE2D0E3E837874612D9476E58F241899D1F1D85 (BundleJni_t578C7BD49F759A34A0B1B324FD7CAB3A57CB0701* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_bundle, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___1_key, int32_t ___2_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5269,7 +5269,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BundleJni_PutInt_mFBE2D0E3E837874612D947
 		return;
 	}
 }
-// Method Definition Index: 93900
+// Method Definition Index: 95741
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BundleJni_PutLong_m5AED6929547416D86FFD2FC0B0144CD1BE743335 (BundleJni_t578C7BD49F759A34A0B1B324FD7CAB3A57CB0701* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_bundle, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___1_key, int64_t ___2_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5300,7 +5300,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BundleJni_PutLong_m5AED6929547416D86FFD2
 		return;
 	}
 }
-// Method Definition Index: 93901
+// Method Definition Index: 95742
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BundleJni_PutString_mB0C8E5493629B0FBB7E2700A212679363321DC1B (BundleJni_t578C7BD49F759A34A0B1B324FD7CAB3A57CB0701* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_bundle, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___1_key, String_t* ___2_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5395,7 +5395,7 @@ IL2CPP_EXTERN_C void JniApi_tB6AD56CE1342D28AE36EE491803BCD1AED31F22E_marshal_co
 IL2CPP_EXTERN_C void JniApi_tB6AD56CE1342D28AE36EE491803BCD1AED31F22E_marshal_com_cleanup(JniApi_tB6AD56CE1342D28AE36EE491803BCD1AED31F22E_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 93902
+// Method Definition Index: 95743
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JniApi__ctor_m4B0A801C84343FA62CEED8A6DAFBADDA17E67491 (JniApi_tB6AD56CE1342D28AE36EE491803BCD1AED31F22E* __this, AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* ___0_notificationManagerClass, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___1_notificationManager, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5467,7 +5467,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JniApi__ctor_m4B0A801C84343FA62CEED8A6DA
 		return;
 	}
 }
-// Method Definition Index: 93903
+// Method Definition Index: 95744
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t JniApi_FindField_m0E4B731AAFE3159365D1A8DC8AB5B634E0D48DA7 (AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* ___0_clazz, String_t* ___1_name, String_t* ___2_signature, bool ___3_isStatic, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5524,7 +5524,7 @@ IL_004d:
 		return L_18;
 	}
 }
-// Method Definition Index: 93904
+// Method Definition Index: 95745
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t JniApi_FindMethod_m3E3753CD23B076E12E089E739FBC37F6980EA6C3 (AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* ___0_clazz, String_t* ___1_name, String_t* ___2_signature, bool ___3_isStatic, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5589,7 +5589,7 @@ IL_004d:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 93905
+// Method Definition Index: 95746
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationCenter_add_OnNotificationReceived_m87E4282897AF0BCEDBD54EAA56C7C76526EC3A0D (NotificationReceivedCallback_t20019F37577336319249E69D13B9EB41D57C692C* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5636,7 +5636,7 @@ IL_0006:
 		return;
 	}
 }
-// Method Definition Index: 93906
+// Method Definition Index: 95747
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationCenter_remove_OnNotificationReceived_mC7BC00BDDA2A56ABAF6F440DC49C73FBE81368CD (NotificationReceivedCallback_t20019F37577336319249E69D13B9EB41D57C692C* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5683,7 +5683,7 @@ IL_0006:
 		return;
 	}
 }
-// Method Definition Index: 93907
+// Method Definition Index: 95748
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidNotificationCenter_Initialize_m7FE4465A27CB4DCF07D138715B26FF553C055CDA (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5957,7 +5957,7 @@ IL_00ad:
 		return L_29;
 	}
 }
-// Method Definition Index: 93908
+// Method Definition Index: 95749
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationCenter_SetPostPermissionSetting_m9E82B540263A30C469C3B4C3F7CD724F88FE9298 (int32_t ___0_status, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5976,7 +5976,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationCenter_SetPostPermiss
 		return;
 	}
 }
-// Method Definition Index: 93909
+// Method Definition Index: 95750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidNotificationCenter_get_UserPermissionToPost_mB4CDF213C94793F39FB65977FD0709542DB2AF22 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6119,7 +6119,7 @@ IL_0079:
 		return L_15;
 	}
 }
-// Method Definition Index: 93910
+// Method Definition Index: 95751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidNotificationCenter_get_CanRequestPermissionToPost_m54524E50897BF4B0411EF56F71378CCA1653F028 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6151,7 +6151,7 @@ IL_0009:
 		return (bool)((((int32_t)((((int32_t)L_1) < ((int32_t)L_2))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 93911
+// Method Definition Index: 95752
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidNotificationCenter_get_ShouldShowPermissionToPostRationale_mD644D1C10F9E093249D91969375BF42296FE44B3 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6198,7 +6198,7 @@ IL_001b:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 93912
+// Method Definition Index: 95753
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidNotificationCenter_get_UsingExactScheduling_m98D91180B3799A9151848EFD1F6489EA2A362DEB (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6231,7 +6231,7 @@ IL_0009:
 		return L_2;
 	}
 }
-// Method Definition Index: 93913
+// Method Definition Index: 95754
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationCenter_RequestExactScheduling_m4808E21CDCA996C0E90728EFB4D14E4F599757DB (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6276,7 +6276,7 @@ IL_0012:
 		return;
 	}
 }
-// Method Definition Index: 93914
+// Method Definition Index: 95755
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationCenter_StartActionForThisPackage_m206D72D18E819A1A753395B76AD5BCCC46CA798F (String_t* ___0_action, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6476,7 +6476,7 @@ IL_0092:
 		return;
 	}
 }
-// Method Definition Index: 93915
+// Method Definition Index: 95756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidNotificationCenter_get_IgnoringBatteryOptimizations_mB68E0670C7363B66C492CD0BC077E526446107AA (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6601,7 +6601,7 @@ IL_0067:
 		return L_15;
 	}
 }
-// Method Definition Index: 93916
+// Method Definition Index: 95757
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationCenter_RequestIgnoreBatteryOptimizations_m26ECC9930A06246A15373178252F555ADE65D2DD (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6646,7 +6646,7 @@ IL_0012:
 		return;
 	}
 }
-// Method Definition Index: 93917
+// Method Definition Index: 95758
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationCenter_RegisterNotificationChannelGroup_m4D1B9ABF90CD93964793BFFA1D0589C8EDDDC4B2 (AndroidNotificationChannelGroup_t904D4285E12D251C03829137D6E36B673A71FA5B ___0_group, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6713,7 +6713,7 @@ IL_003a:
 		return;
 	}
 }
-// Method Definition Index: 93918
+// Method Definition Index: 95759
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationCenter_DeleteNotificationChannelGroup_m8229478740B6E31378AA79FCDEE345B44401C8EC (String_t* ___0_id, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6745,7 +6745,7 @@ IL_0017:
 		return;
 	}
 }
-// Method Definition Index: 93919
+// Method Definition Index: 95760
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationCenter_RegisterNotificationChannel_m3CA615ABEE46287503868C1585FCDF2A60D4C3D2 (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC ___0_channel, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6837,7 +6837,7 @@ IL_006b:
 		return;
 	}
 }
-// Method Definition Index: 93920
+// Method Definition Index: 95761
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC AndroidNotificationCenter_GetNotificationChannel_m0AB088DD1A90862651E97A052BA7736DD8A1B336 (String_t* ___0_channelId, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6873,7 +6873,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidNotificationChannel_tC6BA531E60083BC47
 		return L_6;
 	}
 }
-// Method Definition Index: 93921
+// Method Definition Index: 95762
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidNotificationChannelU5BU5D_t652D39DBFEA112B98179852322BD9ADBE8D8E6D4* AndroidNotificationCenter_GetNotificationChannels_m956F96F69B21B1F7783A6484C1F863AA3FB6CCEB (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7048,7 +7048,7 @@ IL_011d:
 		return L_43;
 	}
 }
-// Method Definition Index: 93922
+// Method Definition Index: 95763
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationCenter_DeleteNotificationChannel_m5144723F93604650B197C84172DEC833BC233720 (String_t* ___0_channelId, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7080,7 +7080,7 @@ IL_0017:
 		return;
 	}
 }
-// Method Definition Index: 93923
+// Method Definition Index: 95764
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidNotificationCenter_SendNotification_mFADE76DB5826511F62598D5DDC8982904AAD7684 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18 ___0_notification, String_t* ___1_channelId, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7166,7 +7166,7 @@ IL_0025:
 		return L_8;
 	}
 }
-// Method Definition Index: 93924
+// Method Definition Index: 95765
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationCenter_SendNotificationWithExplicitID_m30DBF4103DB97ECD750A2942CA5E233D0B17DED6 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18 ___0_notification, String_t* ___1_channelId, int32_t ___2_id, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7245,7 +7245,7 @@ IL_0024:
 		return;
 	}
 }
-// Method Definition Index: 93925
+// Method Definition Index: 95766
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationCenter_SendNotification_m3A2F6E76507993670B90A56EBD2A455048455EAF (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_notificationBuilder, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7277,7 +7277,7 @@ IL_000f:
 		return;
 	}
 }
-// Method Definition Index: 93926
+// Method Definition Index: 95767
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationCenter_SendNotification_m9B18BAEE98A243D221AB56EC6370B79356D7AF24 (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_notificationBuilder, int32_t* ___1_id, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7313,7 +7313,7 @@ IL_0013:
 		return;
 	}
 }
-// Method Definition Index: 93927
+// Method Definition Index: 95768
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidNotificationCenter_ScheduleNotification_m9274C4F9EBB42FBD339E3AA95537FF13143417E3 (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_notificationBuilder, bool ___1_customized, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7334,7 +7334,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidNotificationCenter_ScheduleNot
 		return L_3;
 	}
 }
-// Method Definition Index: 93928
+// Method Definition Index: 95769
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationCenter_UpdateScheduledNotification_m483CD427E1B5FE58A9FAE8CAB8D95C261BBE1CA9 (int32_t ___0_id, AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18 ___1_notification, String_t* ___2_channelId, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7429,7 +7429,7 @@ IL_0037:
 		return;
 	}
 }
-// Method Definition Index: 93929
+// Method Definition Index: 95770
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationCenter_CancelNotification_m50C48C439FB4E69662D5651A3EA04B0A494E1B9C (int32_t ___0_id, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7463,7 +7463,7 @@ IL_0008:
 		return;
 	}
 }
-// Method Definition Index: 93930
+// Method Definition Index: 95771
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationCenter_CancelScheduledNotification_m09AF99C709F179487C1AC459160BD1F8482F2530 (int32_t ___0_id, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7495,7 +7495,7 @@ IL_0017:
 		return;
 	}
 }
-// Method Definition Index: 93931
+// Method Definition Index: 95772
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationCenter_CancelDisplayedNotification_mEDD943C7EACF9DF736A6024F83993DF96A4BB859 (int32_t ___0_id, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7527,7 +7527,7 @@ IL_0017:
 		return;
 	}
 }
-// Method Definition Index: 93932
+// Method Definition Index: 95773
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationCenter_CancelAllNotifications_mF5AFE29E7FC1F8D7155855CC67A671B4DC649B87 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7559,7 +7559,7 @@ IL_0008:
 		return;
 	}
 }
-// Method Definition Index: 93933
+// Method Definition Index: 95774
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationCenter_CancelAllScheduledNotifications_mB9F7CB93FC4AA4E1E925523F11D715B2AC89D37B (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7590,7 +7590,7 @@ IL_0016:
 		return;
 	}
 }
-// Method Definition Index: 93934
+// Method Definition Index: 95775
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationCenter_CancelAllDisplayedNotifications_mE9F1775FEDCAE748489A98734F436E41485C0966 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7621,7 +7621,7 @@ IL_0016:
 		return;
 	}
 }
-// Method Definition Index: 93935
+// Method Definition Index: 95776
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidNotificationCenter_CheckScheduledNotificationStatus_m497C97BA3C4F769675FA5A0138E4BB1F81EDB9A7 (int32_t ___0_id, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7655,7 +7655,7 @@ IL_0009:
 		return (int32_t)(L_3);
 	}
 }
-// Method Definition Index: 93936
+// Method Definition Index: 95777
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidNotificationIntentData_tF4201A845458829CA4214A2FEE5A4E67BC8E2729* AndroidNotificationCenter_GetLastNotificationIntent_mFB308DC75D6A2BB8709BA34ADE13C0860CDC196C (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7718,7 +7718,7 @@ IL_0034:
 		return L_9;
 	}
 }
-// Method Definition Index: 93937
+// Method Definition Index: 95778
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationCenter_OpenNotificationSettings_mCBAB335D216FCE484181556733D187A3711CA3A1 (String_t* ___0_channelId, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7751,7 +7751,7 @@ IL_0008:
 		return;
 	}
 }
-// Method Definition Index: 93938
+// Method Definition Index: 95779
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* AndroidNotificationCenter_CreateNotificationBuilder_m882FE96B446F7752DA065E70138C788AB9A97EA7 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18 ___0_notification, String_t* ___1_channelId, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7787,7 +7787,7 @@ IL_0014:
 		return L_4;
 	}
 }
-// Method Definition Index: 93939
+// Method Definition Index: 95780
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* AndroidNotificationCenter_CreateNotificationBuilder_mBAEF85164D0D956BF460D23859173B639EFE91F2 (int32_t ___0_id, AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18 ___1_notification, String_t* ___2_channelId, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7830,7 +7830,7 @@ IL_0034:
 		return L_9;
 	}
 }
-// Method Definition Index: 93940
+// Method Definition Index: 95781
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationCenter_CreateNotificationBuilder_m9B96B90B140356DAE357B647D2E72A507BAC813B (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18 ___0_notification, String_t* ___1_channelId, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0** ___2_notificationBuilder, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0** ___3_extras, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8374,7 +8374,7 @@ IL_03af:
 		return;
 	}
 }
-// Method Definition Index: 93941
+// Method Definition Index: 95782
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidNotificationIntentData_tF4201A845458829CA4214A2FEE5A4E67BC8E2729* AndroidNotificationCenter_GetNotificationData_mE28487D690B4635F58A28189AA4D7CA19EC7A56A (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_notificationObj, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8734,7 +8734,7 @@ IL_0450:
 		return L_149;
 	}
 }
-// Method Definition Index: 93942
+// Method Definition Index: 95783
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationCenter_ReceivedNotificationCallback_mBAD7E5C376AA4F1AE5823E333F17F784D5191B98 (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_notification, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8759,7 +8759,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationCenter_ReceivedNotifi
 		return;
 	}
 }
-// Method Definition Index: 93943
+// Method Definition Index: 95784
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationCenter__ctor_m1356A1AC8BBBC3B884CDA2B45625E8EB7C54E73E (AndroidNotificationCenter_t2CFF9EDE8FB85C6993B260A6A9E6225D384D173A* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8768,7 +8768,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationCenter__ctor_m1356A1A
 		return;
 	}
 }
-// Method Definition Index: 93944
+// Method Definition Index: 95785
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationCenter__cctor_m7D790FF1D3EBAB7D2D7BC7514DB39EAA46EF8FFD (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8851,7 +8851,7 @@ void NotificationReceivedCallback_Invoke_m61C140E5347A44125C809D5E68530FB4EE7D74
 	NullCheck(___0_data);
 	GenericInterfaceActionInvoker0::Invoke(method, ___0_data);
 }
-// Method Definition Index: 93945
+// Method Definition Index: 95786
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationReceivedCallback__ctor_m1C6581A2A364B5F84236592BEE8C44D9C06E356B (NotificationReceivedCallback_t20019F37577336319249E69D13B9EB41D57C692C* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8910,14 +8910,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationReceivedCallback__ctor_m1C65
 	}
 	__this->___extra_arg = (intptr_t)NotificationReceivedCallback_Invoke_m61C140E5347A44125C809D5E68530FB4EE7D74A4_Multicast;
 }
-// Method Definition Index: 93946
+// Method Definition Index: 95787
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationReceivedCallback_Invoke_m61C140E5347A44125C809D5E68530FB4EE7D74A4 (NotificationReceivedCallback_t20019F37577336319249E69D13B9EB41D57C692C* __this, AndroidNotificationIntentData_tF4201A845458829CA4214A2FEE5A4E67BC8E2729* ___0_data, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, AndroidNotificationIntentData_tF4201A845458829CA4214A2FEE5A4E67BC8E2729*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_data, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 93947
+// Method Definition Index: 95788
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NotificationReceivedCallback_BeginInvoke_m7195606CDAC49D51D798ED12E1D98A6B28358351 (NotificationReceivedCallback_t20019F37577336319249E69D13B9EB41D57C692C* __this, AndroidNotificationIntentData_tF4201A845458829CA4214A2FEE5A4E67BC8E2729* ___0_data, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___1_callback, RuntimeObject* ___2_object, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8925,7 +8925,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NotificationReceivedCallback_B
 	__d_args[0] = ___0_data;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___1_callback, (RuntimeObject*)___2_object);
 }
-// Method Definition Index: 93948
+// Method Definition Index: 95789
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationReceivedCallback_EndInvoke_m85DF87F26C3E670626AB85868003EC5881A05430 (NotificationReceivedCallback_t20019F37577336319249E69D13B9EB41D57C692C* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8939,7 +8939,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotificationReceivedCallback_EndInvoke_m
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 93949
+// Method Definition Index: 95790
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_mB706452B2559848DAC4032647E21CF1A31496DEB (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8957,7 +8957,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_mB706452B2559848DAC403264
 		return;
 	}
 }
-// Method Definition Index: 93950
+// Method Definition Index: 95791
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m6E71531692B5D59264A9AB9B2800CA786AD38E37 (U3CU3Ec_t4795D2EA8B48B91D0F06A6042BB46861429ABF20* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8966,7 +8966,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m6E71531692B5D59264A9AB9B2
 		return;
 	}
 }
-// Method Definition Index: 93951
+// Method Definition Index: 95792
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec_U3C_cctorU3Eb__55_0_m1BF57487F98298E956FDC79C2D655504EA2C5938 (U3CU3Ec_t4795D2EA8B48B91D0F06A6042BB46861429ABF20* __this, AndroidNotificationIntentData_tF4201A845458829CA4214A2FEE5A4E67BC8E2729* ___0_U3Cp0U3E, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8982,7 +8982,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec_U3C_cctorU3Eb__55_0_m1BF57487F98
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 93952
+// Method Definition Index: 95793
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass31_0__ctor_mCEB096104D5BB5C5D4264F758EE29CD987EC196A (U3CU3Ec__DisplayClass31_0_t2A96A805E757C821980EAF42DD678B7CC2FBB48D* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8991,7 +8991,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass31_0__ctor_mCEB0961
 		return;
 	}
 }
-// Method Definition Index: 93953
+// Method Definition Index: 95794
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass31_0_U3CGetNotificationChannelU3Eb__0_m6493A15023515CA67F8046CBD8C2649937A45223 (U3CU3Ec__DisplayClass31_0_t2A96A805E757C821980EAF42DD678B7CC2FBB48D* __this, AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC ___0_channel, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9144,7 +9144,7 @@ IL2CPP_EXTERN_C void AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C
 	il2cpp_codegen_com_destroy_safe_array(marshaled.___U3CVibrationPatternU3Ek__BackingField);
 	marshaled.___U3CVibrationPatternU3Ek__BackingField = NULL;
 }
-// Method Definition Index: 93954
+// Method Definition Index: 95795
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidNotificationChannel_get_Id_m19881BA773D5AB3992A8CAFA89477A507FC778D3 (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9153,7 +9153,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidNotificationChannel_get_Id_m
 		return L_0;
 	}
 }
-// Method Definition Index: 93955
+// Method Definition Index: 95796
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_Id_mF7C5C0A558A8B0936EAEE02E63FA75D3863491E8 (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9164,7 +9164,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_Id_mF7C5C
 		return;
 	}
 }
-// Method Definition Index: 93956
+// Method Definition Index: 95797
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidNotificationChannel_get_Name_mCDFC0742C5DB0653163CABD8D3174AC0E3303235 (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9173,7 +9173,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidNotificationChannel_get_Name
 		return L_0;
 	}
 }
-// Method Definition Index: 93957
+// Method Definition Index: 95798
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_Name_m7BFE6876244461FD7C31E44737BE531FA1C8D06F (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9184,7 +9184,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_Name_m7BF
 		return;
 	}
 }
-// Method Definition Index: 93958
+// Method Definition Index: 95799
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidNotificationChannel_get_Description_mDF556473DB304CED204971A8B69612CBE3D50193 (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9193,7 +9193,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidNotificationChannel_get_Desc
 		return L_0;
 	}
 }
-// Method Definition Index: 93959
+// Method Definition Index: 95800
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_Description_m1FEF9E6977640D864A5A47DFA4B88988E90C3D09 (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9204,7 +9204,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_Descripti
 		return;
 	}
 }
-// Method Definition Index: 93960
+// Method Definition Index: 95801
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidNotificationChannel_get_Group_m437B5A0AF019C5C9DB14B9075B07F85B8F772687 (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9213,7 +9213,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidNotificationChannel_get_Grou
 		return L_0;
 	}
 }
-// Method Definition Index: 93961
+// Method Definition Index: 95802
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_Group_m4BF4B6A313F7CD96B5C3330E07E0E07AC34B809B (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9224,7 +9224,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_Group_m4B
 		return;
 	}
 }
-// Method Definition Index: 93962
+// Method Definition Index: 95803
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidNotificationChannel_get_Importance_mD71CC36503857B97A76BC864D29933770F605CA1 (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9233,7 +9233,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidNotificationChannel_get_Import
 		return L_0;
 	}
 }
-// Method Definition Index: 93963
+// Method Definition Index: 95804
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_Importance_mE15044EC9CF9254A9667DEC1212C42162B34A980 (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9243,7 +9243,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_Importanc
 		return;
 	}
 }
-// Method Definition Index: 93964
+// Method Definition Index: 95805
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidNotificationChannel_get_CanBypassDnd_m3366B1D352E9A859DA278D670F8884B3ABE0C73D (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9252,7 +9252,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidNotificationChannel_get_CanBypass
 		return L_0;
 	}
 }
-// Method Definition Index: 93965
+// Method Definition Index: 95806
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_CanBypassDnd_mC46CCD099353D872B2677782909AB6425709729C (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9262,7 +9262,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_CanBypass
 		return;
 	}
 }
-// Method Definition Index: 93966
+// Method Definition Index: 95807
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidNotificationChannel_get_CanShowBadge_mAE60C3E658FB6D10A5A13DB7EF0F22C60B630EF4 (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9271,7 +9271,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidNotificationChannel_get_CanShowBa
 		return L_0;
 	}
 }
-// Method Definition Index: 93967
+// Method Definition Index: 95808
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_CanShowBadge_mC62C1B6B1A53267281ACC54D88B1882AEBBF6E33 (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9281,7 +9281,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_CanShowBa
 		return;
 	}
 }
-// Method Definition Index: 93968
+// Method Definition Index: 95809
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidNotificationChannel_get_EnableLights_m2BFE53D692477312544C36B8C592B671BBA7369C (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9290,7 +9290,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidNotificationChannel_get_EnableLig
 		return L_0;
 	}
 }
-// Method Definition Index: 93969
+// Method Definition Index: 95810
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_EnableLights_m7CD6A72DB5139D175ADBEB68984EF42E9BC5A19D (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9300,7 +9300,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_EnableLig
 		return;
 	}
 }
-// Method Definition Index: 93970
+// Method Definition Index: 95811
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidNotificationChannel_get_EnableVibration_m159BBC4105ED1415D1442D663FB39F527B905DBC (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9309,7 +9309,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidNotificationChannel_get_EnableVib
 		return L_0;
 	}
 }
-// Method Definition Index: 93971
+// Method Definition Index: 95812
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_EnableVibration_m1D7E703E1989322F82706642D5FDD30BB3FDBDAB (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9319,7 +9319,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_EnableVib
 		return;
 	}
 }
-// Method Definition Index: 93972
+// Method Definition Index: 95813
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D* AndroidNotificationChannel_get_VibrationPattern_m0FC62A16CA5A2E5CF5C908A556E3F3AA50B9FD53 (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9328,7 +9328,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97
 		return L_0;
 	}
 }
-// Method Definition Index: 93973
+// Method Definition Index: 95814
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_VibrationPattern_m5094F0617F624125303CACD9ABECE78F3CEDE5EF (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9339,7 +9339,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_Vibration
 		return;
 	}
 }
-// Method Definition Index: 93974
+// Method Definition Index: 95815
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidNotificationChannel_get_LockScreenVisibility_m107A11A94A036178B2AC78CD9BB19F7A4455B8F0 (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9348,7 +9348,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidNotificationChannel_get_LockSc
 		return L_0;
 	}
 }
-// Method Definition Index: 93975
+// Method Definition Index: 95816
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_LockScreenVisibility_m60EA310F67DFC24F7BB72D956503A85E5AF81A6F (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9358,7 +9358,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_LockScree
 		return;
 	}
 }
-// Method Definition Index: 93976
+// Method Definition Index: 95817
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidNotificationChannel_get_Enabled_mF2DC76901E5D2ECD82EF274229D5D0188E8C2332 (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9368,7 +9368,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidNotificationChannel_get_Enabled_m
 		return (bool)((!(((uint32_t)L_0) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 93977
+// Method Definition Index: 95818
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationChannel__ctor_m34B6C2E63FC733479B457A60CD32B17DB826C92C (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, String_t* ___0_id, String_t* ___1_name, String_t* ___2_description, int32_t ___3_importance, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9447,7 +9447,7 @@ IL2CPP_EXTERN_C void AndroidNotificationChannelGroup_t904D4285E12D251C03829137D6
 	il2cpp_codegen_marshal_free_bstring(marshaled.___U3CDescriptionU3Ek__BackingField);
 	marshaled.___U3CDescriptionU3Ek__BackingField = NULL;
 }
-// Method Definition Index: 93978
+// Method Definition Index: 95819
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidNotificationChannelGroup_get_Id_m940C8E0997F703C5AA8A5AF913792708574F5D93 (AndroidNotificationChannelGroup_t904D4285E12D251C03829137D6E36B673A71FA5B* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9456,7 +9456,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidNotificationChannelGroup_get
 		return L_0;
 	}
 }
-// Method Definition Index: 93979
+// Method Definition Index: 95820
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationChannelGroup_set_Id_mE4A933A76C1DF3F49D80F6B1DF1766A9290A006D (AndroidNotificationChannelGroup_t904D4285E12D251C03829137D6E36B673A71FA5B* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9467,7 +9467,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationChannelGroup_set_Id_m
 		return;
 	}
 }
-// Method Definition Index: 93980
+// Method Definition Index: 95821
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidNotificationChannelGroup_get_Name_m1CD4BEB2F80621A5BA6D5CBF3B7CAF0CB5DECFEA (AndroidNotificationChannelGroup_t904D4285E12D251C03829137D6E36B673A71FA5B* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9476,7 +9476,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidNotificationChannelGroup_get
 		return L_0;
 	}
 }
-// Method Definition Index: 93981
+// Method Definition Index: 95822
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationChannelGroup_set_Name_mAAF14A8CC30D9E784F85DBE71D45BFE3AEC5FEBC (AndroidNotificationChannelGroup_t904D4285E12D251C03829137D6E36B673A71FA5B* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9487,7 +9487,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationChannelGroup_set_Name
 		return;
 	}
 }
-// Method Definition Index: 93982
+// Method Definition Index: 95823
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidNotificationChannelGroup_get_Description_m3367C45F56BF8C7BBA891A3ED5C2F89ADE90D2FC (AndroidNotificationChannelGroup_t904D4285E12D251C03829137D6E36B673A71FA5B* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9496,7 +9496,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidNotificationChannelGroup_get
 		return L_0;
 	}
 }
-// Method Definition Index: 93983
+// Method Definition Index: 95824
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationChannelGroup_set_Description_m61444B57E43696A35F5109961EEE06DB61C1A27F (AndroidNotificationChannelGroup_t904D4285E12D251C03829137D6E36B673A71FA5B* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9515,7 +9515,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationChannelGroup_set_Desc
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 93984
+// Method Definition Index: 95825
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidNotificationExtensions_ToImportance_mF825DF408EBA8407AA80A756321939165CDE9DED (int32_t ___0_importance, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -9547,7 +9547,7 @@ IL_0019:
 		return (int32_t)(3);
 	}
 }
-// Method Definition Index: 93985
+// Method Definition Index: 95826
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidNotificationExtensions_ToLockScreenVisibility_mDF748982613826246900C07483FD4417995D2637 (int32_t ___0_lockscreenVisibility, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -9579,7 +9579,7 @@ IL_0019:
 		return (int32_t)(1);
 	}
 }
-// Method Definition Index: 93986
+// Method Definition Index: 95827
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidNotificationExtensions_ToNotificationStyle_mDE7A7950E6253E58B7C0AD54EAEBDC322EF273CD (int32_t ___0_notificationStyle, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -9611,7 +9611,7 @@ IL_0019:
 		return (int32_t)(0);
 	}
 }
-// Method Definition Index: 93987
+// Method Definition Index: 95828
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidNotificationExtensions_ToGroupAlertBehaviours_mC3532E41409A2AD93B89C88F6E52E12AC064E348 (int32_t ___0_groupAlertBehaviour, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -9643,7 +9643,7 @@ IL_0019:
 		return (int32_t)(0);
 	}
 }
-// Method Definition Index: 93988
+// Method Definition Index: 95829
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F AndroidNotificationExtensions_ToColor_m5C7C27A8A70FA43FC6904E6467CB728DBB0DD7B8 (int32_t ___0_color, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9673,7 +9673,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C
 		return L_12;
 	}
 }
-// Method Definition Index: 93989
+// Method Definition Index: 95830
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidNotificationExtensions_ToInt_m91C0B60EDBD614A641EE3E7AF2D30F227D8ECD67 (Nullable_1_tEE83D90B507D40B6C58B5EEF5B9D44D377B44F11 ___0_color, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9709,7 +9709,7 @@ IL_000b:
 		return ((int32_t)(((int32_t)(((int32_t)(((int32_t)(((int32_t)((int32_t)L_4&((int32_t)255)))<<((int32_t)24)))|((int32_t)(((int32_t)((int32_t)L_6&((int32_t)255)))<<((int32_t)16)))))|((int32_t)(((int32_t)((int32_t)L_8&((int32_t)255)))<<8))))|((int32_t)((int32_t)L_10&((int32_t)255)))));
 	}
 }
-// Method Definition Index: 93990
+// Method Definition Index: 95831
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AndroidNotificationExtensions_ToLong_m92A7E332B73EC658E001120FC0C9D471367E1542 (DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___0_dateTime, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9747,7 +9747,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AndroidNotificationExtensions_ToLong_
 		return L_5;
 	}
 }
-// Method Definition Index: 93991
+// Method Definition Index: 95832
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D AndroidNotificationExtensions_ToDatetime_m768472E0022DD7ADD6F4C64F189EFC822D911D13 (int64_t ___0_dateTime, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9775,7 +9775,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA
 		return L_3;
 	}
 }
-// Method Definition Index: 93992
+// Method Definition Index: 95833
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AndroidNotificationExtensions_ToLong_m62D36F6E745B7E0EC706158960E0650F1A980FC6 (Nullable_1_tE151CE1F6892804B41C4004C95CB57020ABB3272 ___0_timeSpan, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9813,7 +9813,7 @@ IL_000c:
 		return L_4;
 	}
 }
-// Method Definition Index: 93993
+// Method Definition Index: 95834
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A AndroidNotificationExtensions_ToTimeSpan_m296ABA6771A5DA8F6DAF364B998BB78246024E20 (int64_t ___0_timeSpan, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9841,7 +9841,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 93994
+// Method Definition Index: 95835
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidNotificationIntentData_get_Id_m175F68AFE33EA2DAE228413B95BCDE53F29BE324 (AndroidNotificationIntentData_tF4201A845458829CA4214A2FEE5A4E67BC8E2729* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9850,7 +9850,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidNotificationIntentData_get_Id_
 		return L_0;
 	}
 }
-// Method Definition Index: 93995
+// Method Definition Index: 95836
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidNotificationIntentData_get_Channel_m8BCBFB16EFF93071E7E5739464F77B8A4A47F59F (AndroidNotificationIntentData_tF4201A845458829CA4214A2FEE5A4E67BC8E2729* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9859,7 +9859,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidNotificationIntentData_get_C
 		return L_0;
 	}
 }
-// Method Definition Index: 93996
+// Method Definition Index: 95837
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18 AndroidNotificationIntentData_get_Notification_mB63B63D39E63886B1AEA01D3230B93A098112F96 (AndroidNotificationIntentData_tF4201A845458829CA4214A2FEE5A4E67BC8E2729* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9868,7 +9868,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidNotification_t870D188EFDC943952EB96ECD
 		return L_0;
 	}
 }
-// Method Definition Index: 93997
+// Method Definition Index: 95838
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* AndroidNotificationIntentData_get_NativeNotification_mB9ED64AF6E1698FBB0EE2174ACD22927B933C1F1 (AndroidNotificationIntentData_tF4201A845458829CA4214A2FEE5A4E67BC8E2729* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9877,7 +9877,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObject_t8FFB930F335C1178405B82AC2B
 		return L_0;
 	}
 }
-// Method Definition Index: 93998
+// Method Definition Index: 95839
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationIntentData_set_NativeNotification_m1D0827C74509785207483AF0C9F57EC4E945CD74 (AndroidNotificationIntentData_tF4201A845458829CA4214A2FEE5A4E67BC8E2729* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9888,7 +9888,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationIntentData_set_Native
 		return;
 	}
 }
-// Method Definition Index: 93999
+// Method Definition Index: 95840
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationIntentData__ctor_mC71DBF52CCA5391F4F0D04F329F96E834E847383 (AndroidNotificationIntentData_tF4201A845458829CA4214A2FEE5A4E67BC8E2729* __this, int32_t ___0_id, String_t* ___1_channelId, AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18 ___2_notification, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9946,7 +9946,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationIntentData__ctor_mC71
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 94000
+// Method Definition Index: 95841
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidReceivedNotificationMainThreadDispatcher_EnqueueReceivedNotification_m5FE30FC8FD86F26AD0AC5694A43494164E0D7B55 (AndroidReceivedNotificationMainThreadDispatcher_t3D8EDA0C164384620EE8200D64F2EE77373E7AB7* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_notification, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10011,7 +10011,7 @@ IL_0024:
 		return;
 	}
 }
-// Method Definition Index: 94001
+// Method Definition Index: 95842
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidReceivedNotificationMainThreadDispatcher_t3D8EDA0C164384620EE8200D64F2EE77373E7AB7* AndroidReceivedNotificationMainThreadDispatcher_GetInstance_m01DB25903D243BFD867D4DB58A0A6E363E0A7017 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10026,7 +10026,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidReceivedNotificationMainThreadDispatch
 		return L_0;
 	}
 }
-// Method Definition Index: 94002
+// Method Definition Index: 95843
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidReceivedNotificationMainThreadDispatcher_Update_mCF4D8CD56EFBC3A03AC72E192CF11A4A0BB7AE3B (AndroidReceivedNotificationMainThreadDispatcher_t3D8EDA0C164384620EE8200D64F2EE77373E7AB7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10205,7 +10205,7 @@ IL_008c:
 		return;
 	}
 }
-// Method Definition Index: 94003
+// Method Definition Index: 95844
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidReceivedNotificationMainThreadDispatcher_Awake_mD872600A1E79A1A4D281EE64784AC85F854844DE (AndroidReceivedNotificationMainThreadDispatcher_t3D8EDA0C164384620EE8200D64F2EE77373E7AB7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10241,7 +10241,7 @@ IL_001e:
 		return;
 	}
 }
-// Method Definition Index: 94004
+// Method Definition Index: 95845
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidReceivedNotificationMainThreadDispatcher_OnDestroy_mE59CAE879E6ABF3BF07AEC00D714BA054954F7C5 (AndroidReceivedNotificationMainThreadDispatcher_t3D8EDA0C164384620EE8200D64F2EE77373E7AB7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10257,7 +10257,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidReceivedNotificationMainThreadDis
 		return;
 	}
 }
-// Method Definition Index: 94005
+// Method Definition Index: 95846
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidReceivedNotificationMainThreadDispatcher__ctor_m4EA7888A40DBD74FCC19C2ED7D0278CCE4D8E9B1 (AndroidReceivedNotificationMainThreadDispatcher_t3D8EDA0C164384620EE8200D64F2EE77373E7AB7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10297,7 +10297,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidReceivedNotificationMainThreadDis
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 94006
+// Method Definition Index: 95847
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t PermissionRequest_get_Status_m7F1362D18E272FC25BC085ACFD4892461C8CA561 (PermissionRequest_t8F5C0D4BD6DA912863FFE7329DBE056CD2F37046* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10306,7 +10306,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t PermissionRequest_get_Status_m7F1362D
 		return L_0;
 	}
 }
-// Method Definition Index: 94007
+// Method Definition Index: 95848
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PermissionRequest_set_Status_m71661050BE6920B47203A9A11E7517A6F1DF6B7B (PermissionRequest_t8F5C0D4BD6DA912863FFE7329DBE056CD2F37046* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10316,7 +10316,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PermissionRequest_set_Status_m71661050BE
 		return;
 	}
 }
-// Method Definition Index: 94008
+// Method Definition Index: 95849
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PermissionRequest__ctor_m64D09BECCD830256D6FF9173A9E399FD57F6651F (PermissionRequest_t8F5C0D4BD6DA912863FFE7329DBE056CD2F37046* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10363,7 +10363,7 @@ IL_002d:
 		return;
 	}
 }
-// Method Definition Index: 94009
+// Method Definition Index: 95850
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t PermissionRequest_RequestPermission_m6DBA17010CAE32855740E22A07CBB8E4649264B5 (PermissionRequest_t8F5C0D4BD6DA912863FFE7329DBE056CD2F37046* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10414,7 +10414,7 @@ IL_0009:
 		return (int32_t)(4);
 	}
 }
-// Method Definition Index: 94010
+// Method Definition Index: 95851
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PermissionRequest_PermissionResponse_mD1C6B563D20A5BDC42BFDD767C0B1AD4E61ABECB (PermissionRequest_t8F5C0D4BD6DA912863FFE7329DBE056CD2F37046* __this, int32_t ___0_status, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10434,7 +10434,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PermissionRequest_PermissionResponse_mD1
 		return;
 	}
 }
-// Method Definition Index: 94011
+// Method Definition Index: 95852
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PermissionRequest_U3CRequestPermissionU3Eb__5_0_m08DC18B115C109B0CABA25101C8CE76B44045A52 (PermissionRequest_t8F5C0D4BD6DA912863FFE7329DBE056CD2F37046* __this, String_t* ___0_unused, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10443,7 +10443,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PermissionRequest_U3CRequestPermissionU3
 		return;
 	}
 }
-// Method Definition Index: 94012
+// Method Definition Index: 95853
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PermissionRequest_U3CRequestPermissionU3Eb__5_1_mFC0C42667E163F82AF92E7A0CDDF0B0D780E7AF1 (PermissionRequest_t8F5C0D4BD6DA912863FFE7329DBE056CD2F37046* __this, String_t* ___0_unused, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10455,7 +10455,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PermissionRequest_U3CRequestPermissionU3
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 43492
+// Method Definition Index: 43498
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10471,7 +10471,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9C
 		return;
 	}
 }
-// Method Definition Index: 93834
+// Method Definition Index: 95675
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_ShowCustomTimestamp_mEE51AFA13475644D5D23BEAB723EE934D7DC9A8E_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10481,7 +10481,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_Show
 		return;
 	}
 }
-// Method Definition Index: 93805
+// Method Definition Index: 95646
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidNotification_get_Style_m7E45A5EB908132293BB95A1E7509B09CAF792882_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10490,7 +10490,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidNotification_get_S
 		return L_0;
 	}
 }
-// Method Definition Index: 93806
+// Method Definition Index: 95647
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_Style_m02F110048F9A62594E118CBBD10BF06C0F072BB7_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10500,7 +10500,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_Styl
 		return;
 	}
 }
-// Method Definition Index: 93794
+// Method Definition Index: 95635
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_Title_m35F0E43355F04357F2D9331A11704214DAB7A613_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10511,7 +10511,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_Titl
 		return;
 	}
 }
-// Method Definition Index: 93796
+// Method Definition Index: 95637
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_Text_mDED33D1FDAF3BAB04DBFEB2CBD805A2BE91F4AE8_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10522,7 +10522,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_Text
 		return;
 	}
 }
-// Method Definition Index: 93800
+// Method Definition Index: 95641
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_FireTime_mF3EF2E73DDC86E2A3C385005F6678DBDFF6BE340_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10532,7 +10532,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_Fire
 		return;
 	}
 }
-// Method Definition Index: 93798
+// Method Definition Index: 95639
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_SmallIcon_mA6AFEAD07BB549DF80E16532BB43301505E58083_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10543,7 +10543,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_Smal
 		return;
 	}
 }
-// Method Definition Index: 93812
+// Method Definition Index: 95653
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_ShouldAutoCancel_m3A7F5E5A2354D3CFEEB7F604904D5F43BBE41946_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10553,7 +10553,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_Shou
 		return;
 	}
 }
-// Method Definition Index: 93804
+// Method Definition Index: 95645
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_LargeIcon_m5E693366C2066AD15EA7B4E451E08491CD81C2EB_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10564,7 +10564,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_Larg
 		return;
 	}
 }
-// Method Definition Index: 93810
+// Method Definition Index: 95651
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_Number_m15509D86A8A70CA85B834A31B42909D9386CD369_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10574,7 +10574,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_Numb
 		return;
 	}
 }
-// Method Definition Index: 93814
+// Method Definition Index: 95655
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_UsesStopwatch_mAD2AD8F67537B80B1D9659284880AF50F3FB747C_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10584,7 +10584,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_Uses
 		return;
 	}
 }
-// Method Definition Index: 93824
+// Method Definition Index: 95665
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_IntentData_m365B7A0B3DF0856F2731EFE61CB91291BAAFEE07_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10595,7 +10595,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_Inte
 		return;
 	}
 }
-// Method Definition Index: 93816
+// Method Definition Index: 95657
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_Group_mB9237D790F810E60D4C96AAE16CC4DE694EB3093_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10606,7 +10606,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_Grou
 		return;
 	}
 }
-// Method Definition Index: 93818
+// Method Definition Index: 95659
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_GroupSummary_mDE9377022547D20BE6ADEECA56A1A6D5E62AE371_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10616,7 +10616,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_Grou
 		return;
 	}
 }
-// Method Definition Index: 93822
+// Method Definition Index: 95663
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_SortKey_m2A97F9DA6AD77DE804BE4EA57319CA6382DF396F_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10627,7 +10627,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_Sort
 		return;
 	}
 }
-// Method Definition Index: 93820
+// Method Definition Index: 95661
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_GroupAlertBehaviour_mB3D0C8B3446F9AF3F866AE0AA34C0BA75513B2A8_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10637,7 +10637,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_Grou
 		return;
 	}
 }
-// Method Definition Index: 93826
+// Method Definition Index: 95667
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_ShowTimestamp_m3F84DEBD26C1A233AE9FF0D84B4C1F01DBB75CF4_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10647,7 +10647,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_Show
 		return;
 	}
 }
-// Method Definition Index: 94001
+// Method Definition Index: 95842
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AndroidReceivedNotificationMainThreadDispatcher_t3D8EDA0C164384620EE8200D64F2EE77373E7AB7* AndroidReceivedNotificationMainThreadDispatcher_GetInstance_m01DB25903D243BFD867D4DB58A0A6E363E0A7017_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10662,7 +10662,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AndroidReceivedNotificationMainTh
 		return L_0;
 	}
 }
-// Method Definition Index: 93978
+// Method Definition Index: 95819
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidNotificationChannelGroup_get_Id_m940C8E0997F703C5AA8A5AF913792708574F5D93_inline (AndroidNotificationChannelGroup_t904D4285E12D251C03829137D6E36B673A71FA5B* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10671,7 +10671,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidNotificationChan
 		return L_0;
 	}
 }
-// Method Definition Index: 93980
+// Method Definition Index: 95821
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidNotificationChannelGroup_get_Name_m1CD4BEB2F80621A5BA6D5CBF3B7CAF0CB5DECFEA_inline (AndroidNotificationChannelGroup_t904D4285E12D251C03829137D6E36B673A71FA5B* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10680,7 +10680,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidNotificationChan
 		return L_0;
 	}
 }
-// Method Definition Index: 93982
+// Method Definition Index: 95823
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidNotificationChannelGroup_get_Description_m3367C45F56BF8C7BBA891A3ED5C2F89ADE90D2FC_inline (AndroidNotificationChannelGroup_t904D4285E12D251C03829137D6E36B673A71FA5B* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10689,7 +10689,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidNotificationChan
 		return L_0;
 	}
 }
-// Method Definition Index: 93954
+// Method Definition Index: 95795
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidNotificationChannel_get_Id_m19881BA773D5AB3992A8CAFA89477A507FC778D3_inline (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10698,7 +10698,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidNotificationChan
 		return L_0;
 	}
 }
-// Method Definition Index: 93956
+// Method Definition Index: 95797
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidNotificationChannel_get_Name_mCDFC0742C5DB0653163CABD8D3174AC0E3303235_inline (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10707,7 +10707,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidNotificationChan
 		return L_0;
 	}
 }
-// Method Definition Index: 93962
+// Method Definition Index: 95803
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidNotificationChannel_get_Importance_mD71CC36503857B97A76BC864D29933770F605CA1_inline (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10716,7 +10716,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidNotificationChanne
 		return L_0;
 	}
 }
-// Method Definition Index: 93958
+// Method Definition Index: 95799
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidNotificationChannel_get_Description_mDF556473DB304CED204971A8B69612CBE3D50193_inline (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10725,7 +10725,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidNotificationChan
 		return L_0;
 	}
 }
-// Method Definition Index: 93968
+// Method Definition Index: 95809
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AndroidNotificationChannel_get_EnableLights_m2BFE53D692477312544C36B8C592B671BBA7369C_inline (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10734,7 +10734,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AndroidNotificationChannel_g
 		return L_0;
 	}
 }
-// Method Definition Index: 93970
+// Method Definition Index: 95811
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AndroidNotificationChannel_get_EnableVibration_m159BBC4105ED1415D1442D663FB39F527B905DBC_inline (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10743,7 +10743,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AndroidNotificationChannel_g
 		return L_0;
 	}
 }
-// Method Definition Index: 93964
+// Method Definition Index: 95805
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AndroidNotificationChannel_get_CanBypassDnd_m3366B1D352E9A859DA278D670F8884B3ABE0C73D_inline (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10752,7 +10752,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AndroidNotificationChannel_g
 		return L_0;
 	}
 }
-// Method Definition Index: 93966
+// Method Definition Index: 95807
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AndroidNotificationChannel_get_CanShowBadge_mAE60C3E658FB6D10A5A13DB7EF0F22C60B630EF4_inline (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10761,7 +10761,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AndroidNotificationChannel_g
 		return L_0;
 	}
 }
-// Method Definition Index: 93972
+// Method Definition Index: 95813
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D* AndroidNotificationChannel_get_VibrationPattern_m0FC62A16CA5A2E5CF5C908A556E3F3AA50B9FD53_inline (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10770,7 +10770,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Int64U5BU5D_tAEDFCBDB5414E2A140A6
 		return L_0;
 	}
 }
-// Method Definition Index: 93974
+// Method Definition Index: 95815
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidNotificationChannel_get_LockScreenVisibility_m107A11A94A036178B2AC78CD9BB19F7A4455B8F0_inline (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10779,7 +10779,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidNotificationChanne
 		return L_0;
 	}
 }
-// Method Definition Index: 93960
+// Method Definition Index: 95801
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidNotificationChannel_get_Group_m437B5A0AF019C5C9DB14B9075B07F85B8F772687_inline (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10788,7 +10788,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidNotificationChan
 		return L_0;
 	}
 }
-// Method Definition Index: 93781
+// Method Definition Index: 95622
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* BigPictureStyle_get_LargeIcon_mC729BAC357D87E97DCEB7D94EDF2D278DCF7DDD8_inline (BigPictureStyle_t06EB848EE24FCB075EC4C8C1583A16CA1F454948* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10797,7 +10797,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* BigPictureStyle_get_Lar
 		return L_0;
 	}
 }
-// Method Definition Index: 93783
+// Method Definition Index: 95624
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* BigPictureStyle_get_Picture_m59EC59DA2961DADF78FBC3307782DF06FF2951AE_inline (BigPictureStyle_t06EB848EE24FCB075EC4C8C1583A16CA1F454948* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10806,7 +10806,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* BigPictureStyle_get_Pic
 		return L_0;
 	}
 }
-// Method Definition Index: 93785
+// Method Definition Index: 95626
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* BigPictureStyle_get_ContentTitle_mAE5754726702E341B80A853C2C4CC9BC5E9C25DD_inline (BigPictureStyle_t06EB848EE24FCB075EC4C8C1583A16CA1F454948* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10815,7 +10815,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* BigPictureStyle_get_Con
 		return L_0;
 	}
 }
-// Method Definition Index: 93787
+// Method Definition Index: 95628
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* BigPictureStyle_get_ContentDescription_mBEAA3D2B164595489E1BDCEFDF982DE744E08BFC_inline (BigPictureStyle_t06EB848EE24FCB075EC4C8C1583A16CA1F454948* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10824,7 +10824,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* BigPictureStyle_get_Con
 		return L_0;
 	}
 }
-// Method Definition Index: 93789
+// Method Definition Index: 95630
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* BigPictureStyle_get_SummaryText_m36211809087DF0568013AE51CABE1B8D2A4380B0_inline (BigPictureStyle_t06EB848EE24FCB075EC4C8C1583A16CA1F454948* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10833,7 +10833,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* BigPictureStyle_get_Sum
 		return L_0;
 	}
 }
-// Method Definition Index: 93791
+// Method Definition Index: 95632
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool BigPictureStyle_get_ShowWhenCollapsed_mF1AF5AD199FF5EBBEACB8EA4D6AFBA894BDB671C_inline (BigPictureStyle_t06EB848EE24FCB075EC4C8C1583A16CA1F454948* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10842,7 +10842,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool BigPictureStyle_get_ShowWhen
 		return L_0;
 	}
 }
-// Method Definition Index: 3953
+// Method Definition Index: 3954
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline (intptr_t ___0_value1, intptr_t ___1_value2, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10852,7 +10852,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool IntPtr_op_Equality_m7D9CDCDE
 		return (bool)((((intptr_t)L_0) == ((intptr_t)L_1))? 1 : 0);
 	}
 }
-// Method Definition Index: 93955
+// Method Definition Index: 95796
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_Id_mF7C5C0A558A8B0936EAEE02E63FA75D3863491E8_inline (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10863,7 +10863,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotificationChannel_s
 		return;
 	}
 }
-// Method Definition Index: 93957
+// Method Definition Index: 95798
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_Name_m7BFE6876244461FD7C31E44737BE531FA1C8D06F_inline (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10874,7 +10874,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotificationChannel_s
 		return;
 	}
 }
-// Method Definition Index: 93963
+// Method Definition Index: 95804
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_Importance_mE15044EC9CF9254A9667DEC1212C42162B34A980_inline (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10884,7 +10884,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotificationChannel_s
 		return;
 	}
 }
-// Method Definition Index: 93959
+// Method Definition Index: 95800
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_Description_m1FEF9E6977640D864A5A47DFA4B88988E90C3D09_inline (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10895,7 +10895,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotificationChannel_s
 		return;
 	}
 }
-// Method Definition Index: 93969
+// Method Definition Index: 95810
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_EnableLights_m7CD6A72DB5139D175ADBEB68984EF42E9BC5A19D_inline (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10905,7 +10905,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotificationChannel_s
 		return;
 	}
 }
-// Method Definition Index: 93971
+// Method Definition Index: 95812
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_EnableVibration_m1D7E703E1989322F82706642D5FDD30BB3FDBDAB_inline (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10915,7 +10915,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotificationChannel_s
 		return;
 	}
 }
-// Method Definition Index: 93965
+// Method Definition Index: 95806
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_CanBypassDnd_mC46CCD099353D872B2677782909AB6425709729C_inline (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10925,7 +10925,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotificationChannel_s
 		return;
 	}
 }
-// Method Definition Index: 93967
+// Method Definition Index: 95808
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_CanShowBadge_mC62C1B6B1A53267281ACC54D88B1882AEBBF6E33_inline (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10935,7 +10935,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotificationChannel_s
 		return;
 	}
 }
-// Method Definition Index: 93973
+// Method Definition Index: 95814
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_VibrationPattern_m5094F0617F624125303CACD9ABECE78F3CEDE5EF_inline (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10946,7 +10946,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotificationChannel_s
 		return;
 	}
 }
-// Method Definition Index: 93975
+// Method Definition Index: 95816
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_LockScreenVisibility_m60EA310F67DFC24F7BB72D956503A85E5AF81A6F_inline (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10956,7 +10956,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotificationChannel_s
 		return;
 	}
 }
-// Method Definition Index: 93961
+// Method Definition Index: 95802
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_Group_m4BF4B6A313F7CD96B5C3330E07E0E07AC34B809B_inline (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10967,7 +10967,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotificationChannel_s
 		return;
 	}
 }
-// Method Definition Index: 93799
+// Method Definition Index: 95640
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D AndroidNotification_get_FireTime_m0AF733556F5435FEEDEF6970FB4E0DB3A58077D5_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10976,7 +10976,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89
 		return L_0;
 	}
 }
-// Method Definition Index: 93797
+// Method Definition Index: 95638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidNotification_get_SmallIcon_m77174654228487FB24F21C67332E9FD2D61AF205_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10985,7 +10985,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidNotification_get
 		return L_0;
 	}
 }
-// Method Definition Index: 93803
+// Method Definition Index: 95644
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidNotification_get_LargeIcon_mF1632ADD12CBED7A6D19A1A02B22B4FD188A9533_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10994,7 +10994,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidNotification_get
 		return L_0;
 	}
 }
-// Method Definition Index: 93793
+// Method Definition Index: 95634
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidNotification_get_Title_m46212F8E4679C44AB95B99590BBB348A18DD3731_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11003,7 +11003,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidNotification_get
 		return L_0;
 	}
 }
-// Method Definition Index: 93795
+// Method Definition Index: 95636
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidNotification_get_Text_m141540044DCE8803E1AE7923C40AAFC9C43FC970_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11012,7 +11012,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidNotification_get
 		return L_0;
 	}
 }
-// Method Definition Index: 93811
+// Method Definition Index: 95652
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AndroidNotification_get_ShouldAutoCancel_m4F131946B79B3454C37F86FC405A619D6D6F821A_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11021,7 +11021,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AndroidNotification_get_Shou
 		return L_0;
 	}
 }
-// Method Definition Index: 93809
+// Method Definition Index: 95650
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidNotification_get_Number_m03B14CBBA8BC94C2039834EC39644C92C39D04B7_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11030,7 +11030,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidNotification_get_N
 		return L_0;
 	}
 }
-// Method Definition Index: 93831
+// Method Definition Index: 95672
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Nullable_1_t205AC5F81B295644EF141E6849012ECD7E78282F AndroidNotification_get_BigPicture_m176D97D4176E0066F8305DA751B4B9D9B0B9F536_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11039,7 +11039,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Nullable_1_t205AC5F81B295644EF141
 		return L_0;
 	}
 }
-// Method Definition Index: 93833
+// Method Definition Index: 95674
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AndroidNotification_get_ShowCustomTimestamp_mFD163DDA1AA335F2AB280AE5D37EA1EA19096DBC_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11048,7 +11048,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AndroidNotification_get_Show
 		return L_0;
 	}
 }
-// Method Definition Index: 93827
+// Method Definition Index: 95668
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D AndroidNotification_get_CustomTimestamp_mEFC143569732A9E663FD726C6722E69B0E234547_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11057,7 +11057,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89
 		return L_0;
 	}
 }
-// Method Definition Index: 93815
+// Method Definition Index: 95656
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidNotification_get_Group_mE15A7461C61CA2056EDE3E69F3C67494CAC6289E_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11066,7 +11066,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidNotification_get
 		return L_0;
 	}
 }
-// Method Definition Index: 93817
+// Method Definition Index: 95658
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AndroidNotification_get_GroupSummary_m74B1DC2FB5B4C567BDF4749B6A8D9465ADC12A9C_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11075,7 +11075,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AndroidNotification_get_Grou
 		return L_0;
 	}
 }
-// Method Definition Index: 93821
+// Method Definition Index: 95662
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidNotification_get_SortKey_mD49CA6B1F49B743D066BB5AE3678D59C1F8282F3_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11084,7 +11084,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidNotification_get
 		return L_0;
 	}
 }
-// Method Definition Index: 93825
+// Method Definition Index: 95666
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AndroidNotification_get_ShowTimestamp_m9A2D1625C823BC25184648E202ACBB57601DC007_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11093,7 +11093,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AndroidNotification_get_Show
 		return L_0;
 	}
 }
-// Method Definition Index: 93813
+// Method Definition Index: 95654
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AndroidNotification_get_UsesStopwatch_m78EB97ECEB853B17EB048B8E6494B00EDFAE8C37_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11102,7 +11102,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AndroidNotification_get_Uses
 		return L_0;
 	}
 }
-// Method Definition Index: 93819
+// Method Definition Index: 95660
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidNotification_get_GroupAlertBehaviour_m1888DF8835E96E8557F1A6F09C78F1E58B35DE9F_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11111,7 +11111,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidNotification_get_G
 		return L_0;
 	}
 }
-// Method Definition Index: 93823
+// Method Definition Index: 95664
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidNotification_get_IntentData_mDACD0A1A05BF9C10E52C533F5F8887ADD862BCE3_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11120,7 +11120,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidNotification_get
 		return L_0;
 	}
 }
-// Method Definition Index: 93784
+// Method Definition Index: 95625
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BigPictureStyle_set_Picture_m41C910CF0EB6CAD5E4D267FA924253450D046FDD_inline (BigPictureStyle_t06EB848EE24FCB075EC4C8C1583A16CA1F454948* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11131,7 +11131,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BigPictureStyle_set_Picture_
 		return;
 	}
 }
-// Method Definition Index: 93782
+// Method Definition Index: 95623
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BigPictureStyle_set_LargeIcon_m650AA29718800E5C1C7821E1C854007F6FFA4109_inline (BigPictureStyle_t06EB848EE24FCB075EC4C8C1583A16CA1F454948* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11142,7 +11142,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BigPictureStyle_set_LargeIco
 		return;
 	}
 }
-// Method Definition Index: 93786
+// Method Definition Index: 95627
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BigPictureStyle_set_ContentTitle_mC20D870851C6B6D368B45FF04BC21FF09CE5DFCC_inline (BigPictureStyle_t06EB848EE24FCB075EC4C8C1583A16CA1F454948* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11153,7 +11153,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BigPictureStyle_set_ContentT
 		return;
 	}
 }
-// Method Definition Index: 93788
+// Method Definition Index: 95629
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BigPictureStyle_set_ContentDescription_m666A2D473FF1DB56A4FDCB0A07DE7421ED5B433A_inline (BigPictureStyle_t06EB848EE24FCB075EC4C8C1583A16CA1F454948* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11164,7 +11164,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BigPictureStyle_set_ContentD
 		return;
 	}
 }
-// Method Definition Index: 93790
+// Method Definition Index: 95631
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BigPictureStyle_set_SummaryText_m9C4A2C8EACB08930CD64D58D0E24126D4BFF3191_inline (BigPictureStyle_t06EB848EE24FCB075EC4C8C1583A16CA1F454948* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11175,7 +11175,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BigPictureStyle_set_SummaryT
 		return;
 	}
 }
-// Method Definition Index: 93792
+// Method Definition Index: 95633
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BigPictureStyle_set_ShowWhenCollapsed_m98CE8B7C9AC730D46E7F207877EC576928F41F6D_inline (BigPictureStyle_t06EB848EE24FCB075EC4C8C1583A16CA1F454948* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11185,7 +11185,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BigPictureStyle_set_ShowWhen
 		return;
 	}
 }
-// Method Definition Index: 93998
+// Method Definition Index: 95839
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotificationIntentData_set_NativeNotification_m1D0827C74509785207483AF0C9F57EC4E945CD74_inline (AndroidNotificationIntentData_tF4201A845458829CA4214A2FEE5A4E67BC8E2729* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11196,14 +11196,14 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotificationIntentDat
 		return;
 	}
 }
-// Method Definition Index: 93946
+// Method Definition Index: 95787
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NotificationReceivedCallback_Invoke_m61C140E5347A44125C809D5E68530FB4EE7D74A4_inline (NotificationReceivedCallback_t20019F37577336319249E69D13B9EB41D57C692C* __this, AndroidNotificationIntentData_tF4201A845458829CA4214A2FEE5A4E67BC8E2729* ___0_data, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, AndroidNotificationIntentData_tF4201A845458829CA4214A2FEE5A4E67BC8E2729*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_data, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 43525
+// Method Definition Index: 43531
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color32__ctor_mC9C6B443F0C7CA3F8B174158B2AF6F05E18EAC4E_inline (Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B* __this, uint8_t ___0_r, uint8_t ___1_g, uint8_t ___2_b, uint8_t ___3_a, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11220,7 +11220,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color32__ctor_mC9C6B443F0C7C
 		return;
 	}
 }
-// Method Definition Index: 43527
+// Method Definition Index: 43533
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color32_op_Implicit_m47CBB138122B400E0B1F4BFD7C30A6C2C00FCA3E_inline (Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___0_c, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11248,7 +11248,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED02
 		return L_12;
 	}
 }
-// Method Definition Index: 43526
+// Method Definition Index: 43532
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B Color32_op_Implicit_m79AF5E0BDE9CE041CAC4D89CBFA66E71C6DD1B70_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_c, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11292,7 +11292,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color32_t73C5004937BF5BB8AD55323D
 		return L_20;
 	}
 }
-// Method Definition Index: 94007
+// Method Definition Index: 95848
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PermissionRequest_set_Status_m71661050BE6920B47203A9A11E7517A6F1DF6B7B_inline (PermissionRequest_t8F5C0D4BD6DA912863FFE7329DBE056CD2F37046* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11302,7 +11302,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PermissionRequest_set_Status
 		return;
 	}
 }
-// Method Definition Index: 94006
+// Method Definition Index: 95847
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t PermissionRequest_get_Status_m7F1362D18E272FC25BC085ACFD4892461C8CA561_inline (PermissionRequest_t8F5C0D4BD6DA912863FFE7329DBE056CD2F37046* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11311,7 +11311,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t PermissionRequest_get_Sta
 		return L_0;
 	}
 }
-// Method Definition Index: 2216
+// Method Definition Index: 2217
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_mD63976C410D14373D6D1D3E713C09B1E152F2166_inline (Nullable_1_tE151CE1F6892804B41C4004C95CB57020ABB3272* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11320,7 +11320,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_mD63
 		return L_0;
 	}
 }
-// Method Definition Index: 2216
+// Method Definition Index: 2217
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_mFAF0B4EEA878E596C80258FE3BDA57CEF40C8D7F_inline (Nullable_1_tEE83D90B507D40B6C58B5EEF5B9D44D377B44F11* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11329,7 +11329,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_mFAF
 		return L_0;
 	}
 }
-// Method Definition Index: 2216
+// Method Definition Index: 2217
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_m9877585702B67F8BA1947B51F4631614D6A3044F_inline (Nullable_1_t205AC5F81B295644EF141E6849012ECD7E78282F* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11338,7 +11338,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_m987
 		return L_0;
 	}
 }
-// Method Definition Index: 3325
+// Method Definition Index: 3326
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* Array_Empty_TisIl2CppSharedGenericObject_m688909407CF299AE69145CC33ACB1E90C775C653_gshared_inline (const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -11350,7 +11350,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR __CanonU5BU5D_tFF96AE6C231BB36A6C
 		return L_0;
 	}
 }
-// Method Definition Index: 11451
+// Method Definition Index: 11453
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m0CE6E39234ED33F5195AABC8029D06D4756C75C1_gshared_inline (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11390,7 +11390,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11440
+// Method Definition Index: 11442
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mD2ED26ACAF3BAF386FFEA83893BA51DB9FD8BA30_fshared_inline (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11399,7 +11399,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mD2ED26A
 		return L_0;
 	}
 }
-// Method Definition Index: 11504
+// Method Definition Index: 11506
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Enumerator_get_Current_mA50CED82C4671CC4E1D82333FAC2587F700565D0_gshared_inline (Enumerator_tC367FBE981D257FF6A6357382526F6EC9FF3B2F9* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11408,7 +11408,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Enumer
 		return L_0;
 	}
 }
-// Method Definition Index: 11459
+// Method Definition Index: 11461
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_mCCC05B98943E8F4E0F6FBF47063A269048AE71E5_gshared_inline (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11439,7 +11439,7 @@ IL_003c:
 		return;
 	}
 }
-// Method Definition Index: 43764
+// Method Definition Index: 43770
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
