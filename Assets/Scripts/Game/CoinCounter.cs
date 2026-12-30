@@ -54,4 +54,27 @@ public class CoinCounter : MonoBehaviour
             label.text = Services.Save.GetInt("coins", 0).ToString();
     }
 
+
+
+    // Call this only after the player earns an ad reward.
+    public void AddAdReward()
+    {
+        const int reward = 10;
+
+        int currentCoins = Services.Save.GetInt("coins", 0);
+
+        Services.Save.SetInt("coins", currentCoins + reward);
+
+        Show();
+
+        if (Services.Settings.VibrationOn)
+            Services.Haptics?.Vibrate(150);
+
+        if (youaernedText != null)
+            youaernedText.text = $"{reward}";
+
+        Debug.Log("Rewarded ad: 10 coins earned!");
+    }
+
+
 }
