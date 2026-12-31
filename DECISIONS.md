@@ -92,3 +92,17 @@
 **AI:** Used ChatGPT to help implement and document mobile notifications, permission timing, and haptic feedback.
 
 **Who:** Yael Rosenblat, Chen Weiss, May Solomon.
+
+## 2026-12-31 — Optional rewarded ad on the home screen
+
+**Decision**
+
+Players can tap **FREE COINS** on the home screen to watch a test ad for 10 coins. The button stays disabled until an ad is ready. Closing an ad without earning the reward leaves the balance unchanged.
+
+**Reason**
+
+Players can see the coin balance before and after watching. Placing the offer between rounds keeps it out of timed gameplay and lets players start the next round even when no ad is available.
+
+**AI assistance**
+
+ChatGPT helped review the retry and reward logic and document the integration.

@@ -7,6 +7,9 @@ public class RewardedAdButton : MonoBehaviour
     [SerializeField] private Button watchAdButton;
     [SerializeField] private CoinCounter coinCounter;
 
+    private const float RetrySeconds = 30f;
+    private float nextLoadTime;
+
     private void Start()
     {
         if (watchAdButton == null)  
@@ -16,20 +19,28 @@ public class RewardedAdButton : MonoBehaviour
 
         watchAdButton.onClick.AddListener(WatchAd);
 
-        Services.Ads.LoadRewardedAd();
+        RequestAd();
     }
 
     private void Update()
     {
-        if (Services.Ads != null)
-            watchAdButton.interactable =
-                Services.Ads.IsRewardedAdReady;
+        watchAdButton.interactable = Services.Ads != null && Services.Ads.IsRewardedAdReady;
+        if (!watchAdButton.interactable && Time.unscaledTime >= nextLoadTime)
+            RequestAd();
+    }
+
+    private void RequestAd()
+    {
+        nextLoadTime = Time.unscaledTime + RetrySeconds;
+        Services.Ads?.LoadRewardedAd();
     }
 
     private void WatchAd()
     {
-        watchAdButton.interactable = false;
+        if (Services.Ads == null || !Services.Ads.IsRewardedAdReady)
+            return;
 
+        watchAdButton.interactable = false;
         Services.Ads.ShowRewardedAd(() =>
         {
             coinCounter.AddAdReward();
