@@ -129,8 +129,15 @@ Players can enable or disable vibration in Settings. The preference is saved loc
 - [DECISIONS.md](DECISIONS.md) — dated implementation decisions.
 
 ### Demonstration Evidence
-Add the following evidence before submission:
-- A 20–30 second Android video showing progress saved after swiping the game away and reopening it.
-- A screenshot of the delivered return reminder notification.
-- Evidence of the pause screen appearing when returning to an active level.
-- Evidence of Android vibration feedback and the Settings toggle.
+
+[Watch the Android progress recovery video](https://drive.google.com/file/d/1e4P-XuxhWDCNsGWY5Y-wdM6DIWvGAcqn/view?usp=drivesdk)
+
+Compare the saved progress before swiping the game away and after reopening it.
+
+#### Return reminder
+
+<img src="m8-reminder.jpg" alt="Little Grocery Store notification saying Your store is waiting! Come back and play." width="440">
+
+#### Pause on return
+
+<img src="m8-pause.png" alt="Paused level with 12 seconds remaining and Resume and Menu buttons" width="260">
