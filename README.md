@@ -135,6 +135,16 @@ Add the following evidence before submission:
 - Evidence of the pause screen appearing when returning to an active level.
 - Evidence of Android vibration feedback and the Settings toggle.
 
-## Milestone 9 – A rewarded ad
+## Milestone 9 — Rewarded ad
 
+Start from Bootstrap. On the home screen, **FREE COINS** offers 10 coins for watching a Google test ad. The Editor simulates a reward immediately. The Android build uses the Google Mobile Ads SDK.
 
+[Watch the Android rewarded ad demo (10 to 20 coins)](https://drive.google.com/file/d/1zqkZ4V5INtMyLwF3GJnozr0100BgE8Y8/view?usp=drivesdk)
+
+### Android checks
+
+1. Build from a clean checkout on a second computer. Launch on a phone and note the balance. The button should stay disabled until the ad is ready.
+2. Tap **FREE COINS** and complete the test ad. The balance should increase by exactly 10 once. Wait for the next ad to load and check that the button becomes available again.
+3. If the ad allows an early exit, close before earning the reward and confirm that the balance stays unchanged.
+
+See [Integration](INTEGRATION.md), [Placement decision](DECISIONS.md) and [Android permissions](PERMISSIONS.md).
