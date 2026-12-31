@@ -11,10 +11,10 @@ public class AdMobAdsService : IAdsService
     private RewardedAd rewardedAd;
     private bool initialized;
     private bool isLoading;
-    private Action rewardCallback;
+    private bool isShowing;
 
     public bool IsRewardedAdReady =>
-        rewardedAd != null && rewardedAd.CanShowAd();
+        !isShowing && rewardedAd != null && rewardedAd.CanShowAd();
 
     public AdMobAdsService()
     {
@@ -29,7 +29,7 @@ public class AdMobAdsService : IAdsService
 
     public void LoadRewardedAd()
     {
-        if (!initialized || isLoading || IsRewardedAdReady)
+        if (!initialized || isShowing || isLoading || IsRewardedAdReady)
             return;
 
         isLoading = true;
@@ -88,14 +88,22 @@ public class AdMobAdsService : IAdsService
             return;
         }
 
-        rewardCallback = onRewarded;
+        var unityThread = System.Threading.SynchronizationContext.Current;
+        isShowing = true;
+        Action rewardCallback = onRewarded;
 
         rewardedAd.Show((Reward reward) =>
         {
             Debug.Log("User earned the rewarded ad reward.");
 
-            rewardCallback?.Invoke();
-            rewardCallback = null;
+            var grant = System.Threading.Interlocked.Exchange(ref rewardCallback, null);
+            if (grant == null)
+                return;
+
+            if (System.Threading.SynchronizationContext.Current == unityThread)
+                grant();
+            else
+                unityThread.Post(_ => grant(), null);
         });
     }
 
@@ -107,6 +115,6 @@ public class AdMobAdsService : IAdsService
             rewardedAd = null;
         }
 
-        rewardCallback = null;
+        isShowing = false;
     }
 }
