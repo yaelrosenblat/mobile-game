@@ -97,7 +97,7 @@
 
 **Decision**
 
-Players can tap Add 10 on the home screen to watch a test ad for 10 coins. The button stays disabled until an ad is ready. Closing an ad without earning the reward leaves the balance unchanged.
+Players can tap **FREE COINS** on the home screen to watch a test ad for 10 coins. The button stays disabled until an ad is ready. Closing an ad without earning the reward leaves the balance unchanged.
 
 **Reason**
 
