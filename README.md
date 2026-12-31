@@ -134,3 +134,7 @@ Add the following evidence before submission:
 - A screenshot of the delivered return reminder notification.
 - Evidence of the pause screen appearing when returning to an active level.
 - Evidence of Android vibration feedback and the Settings toggle.
+
+## Milestone 9 – A rewarded ad
+
+
